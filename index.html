@@ -33,6 +33,7 @@ h1{margin:0;font-size:1.5rem}
 input,select{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
 input[type=search]{flex:1 1 200px;min-width:0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+@media (max-width:600px){.controls{position:static}}
 .toggle{display:flex;align-items:center;gap:6px;font-size:.9rem;color:var(--muted)}
 .hint{font-size:.8rem;color:var(--accent)}
 .chip{border:1px solid var(--line);background:var(--chip);color:var(--text);border-radius:999px;padding:4px 11px;font-size:.85rem;cursor:pointer;user-select:none}
@@ -45,6 +46,9 @@ h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
 .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
 .top>div{min-width:0}
+.head{display:flex;gap:10px;align-items:flex-start}
+.txt{min-width:0}
+.thumb{width:64px;height:64px;flex:none;object-fit:contain;background:#fff;border-radius:8px;border:1px solid var(--line)}
 .name{font-weight:600;overflow-wrap:anywhere}
 .store{font-size:.78rem;color:var(--muted)}
 .badge{font-size:.75rem;font-weight:600;padding:3px 8px;border-radius:999px;white-space:nowrap}
@@ -128,7 +132,7 @@ function card(o){
   const u=unitLbl[o.einheit];
   const pos = (o.tief!=null && o.hoch>o.tief) ? Math.min(1,Math.max(0,(o.preis-o.tief)/(o.hoch-o.tief))) : null;
   return `<div class="card">
-    <div class="top"><div><div class="name">${o.name}</div><div class="store">${o.markt}${o.packung?" · "+o.packung:""}${o.gueltig_von?" · "+fmtDate(o.gueltig_von)+"–"+fmtDate(o.gueltig_bis):""}</div></div>
+    <div class="top"><div class="head">${o.bild?`<img class="thumb" src="${o.bild}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`:""}<div class="txt"><div class="name">${o.name}</div><div class="store">${o.markt}${o.packung?" · "+o.packung:""}${o.gueltig_von?" · "+fmtDate(o.gueltig_von)+"–"+fmtDate(o.gueltig_bis):""}</div></div></div>
       <span class="badge ${cls}" title="${o.grund}">${lbl}</span></div>
     <div class="price"><strong>${eur(o.preis)}</strong>${o.normal>o.preis?`<s>${eur(o.normal)}</s>`:""}
       <span class="unit">${o.ersparnis!=null?"−"+Math.max(0,Math.round(o.ersparnis*100))+" %":""}${o.grundpreis?` · ${eur(o.grundpreis)}/${u}`:""}</span></div>

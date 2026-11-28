@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angebots-Check 70734</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --text:#1c2230; --muted:#667085; --line:#e4e7ec;
+  --accent:#2f6fed; --good:#12805c; --good-bg:#e3f5ec; --ok:#a15c00; --ok-bg:#fdf1dc;
+  --bad:#c0362c; --bad-bg:#fbe5e3; --chip:#eef1f5;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12151b; --card:#1b1f27; --text:#e6e9ef; --muted:#98a2b3; --line:#2b313c;
+    --accent:#6b9bff; --good:#4fd1a1; --good-bg:#16352b; --ok:#f2b555; --ok-bg:#3a2d16;
+    --bad:#ff8a80; --bad-bg:#3d1f1d; --chip:#252a34;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12151b; --card:#1b1f27; --text:#e6e9ef; --muted:#98a2b3; --line:#2b313c;
+  --accent:#6b9bff; --good:#4fd1a1; --good-bg:#16352b; --ok:#f2b555; --ok-bg:#3a2d16;
+  --bad:#ff8a80; --bad-bg:#3d1f1d; --chip:#252a34;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:20px 16px 8px;max-width:1100px;margin:0 auto}
+h1{margin:0;font-size:1.5rem}
+.sub{color:var(--muted);margin-top:4px}
+.demo{margin-top:10px;padding:8px 12px;border-radius:8px;background:var(--ok-bg);color:var(--ok);font-size:.88rem}
+.controls{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.controls-inner{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input,select{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+input[type=search]{flex:1 1 200px;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--text);border-radius:999px;padding:4px 11px;font-size:.85rem;cursor:pointer;user-select:none}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+main{max-width:1100px;margin:0 auto;padding:8px 16px 40px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--muted);font-size:.85rem;margin:10px 0 4px}
+h2{font-size:1.1rem;margin:22px 0 10px;display:flex;align-items:baseline;gap:8px}
+h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.name{font-weight:600}
+.store{font-size:.78rem;color:var(--muted)}
+.badge{font-size:.75rem;font-weight:600;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.b-good{background:var(--good-bg);color:var(--good)}
+.b-ok{background:var(--ok-bg);color:var(--ok)}
+.b-bad{background:var(--bad-bg);color:var(--bad)}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price strong{font-size:1.35rem}
+.price s{color:var(--muted)}
+.unit{color:var(--muted);font-size:.85rem}
+.bar{position:relative;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--good),var(--ok),var(--bad));opacity:.85;margin:6px 0 2px}
+.bar i{position:absolute;top:-4px;width:3px;height:14px;background:var(--text);border-radius:2px;transform:translateX(-50%)}
+.barlbl{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted)}
+.facts{font-size:.82rem;color:var(--muted);display:grid;grid-template-columns:1fr auto;gap:2px 10px}
+.facts b{color:var(--text);font-weight:500;text-align:right}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:.82rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>Angebots-Check · PLZ 70734 (Fellbach)</h1>
+  <div class="sub">Angebote dieser Woche nach Kategorie, mit Vergleich zum üblichen Preis</div>
+  <div class="demo"><b>Test-Version:</b> Alle Produkte und Preise unten sind erfundene Beispieldaten, nur zur Vorschau der Darstellung.</div>
+</header>
+
+<div class="controls"><div class="controls-inner">
+  <input type="search" id="q" placeholder="Produkt suchen …">
+  <select id="rating">
+    <option value="">Alle Bewertungen</option>
+    <option value="good">🟢 Nur Top-Preise</option>
+    <option value="ok">🟡 Nur normale Angebote</option>
+    <option value="bad">🔴 Nur keine Schnäppchen</option>
+  </select>
+  <select id="sort">
+    <option value="score">Sortierung: beste Deals zuerst</option>
+    <option value="saving">Größte Ersparnis in %</option>
+    <option value="unit">Günstigster Grundpreis</option>
+    <option value="name">Name A–Z</option>
+  </select>
+  <div class="chips" id="stores"></div>
+</div></div>
+
+<main>
+  <div class="legend">
+    <span>🟢 <b>Top-Preis</b>: auf/unter dem Tiefstpreis der letzten 90 Tage</span>
+    <span>🟡 <b>Normales Angebot</b>: günstiger als üblich, aber nicht der beste Preis</span>
+    <span>🔴 <b>Kein Schnäppchen</b>: kaum Ersparnis oder teurer als die Eigenmarke</span>
+  </div>
+  <div id="list"></div>
+</main>
+
+<footer>
+  Vergleichspreis = üblicher Regalpreis des Produkts. Spanne = Tiefst- bis Höchstpreis der letzten 90 Tage (in der echten Version aus der eigenen Preisgeschichte).
+  Metro: Großhandel, nur mit Kundenkarte, Preise hier brutto.
+</footer>
+
+<script>
+// Beispieldaten (erfunden). Felder: markt, name, kat, menge, einheit (kg|l|stk), preis, normal, tief (90 T.), hoch (90 T.), em = Grundpreis der Eigenmarke (€/Einheit) oder null
+const OFFERS = [
+  ["Aldi","Rinderhackfleisch","Fleisch & Wurst",0.5,"kg",3.99,5.49,3.79,5.49,8.98],
+  ["Lidl","Hähnchenbrustfilet","Fleisch & Wurst",1.0,"kg",7.99,10.99,7.49,10.99,null],
+  ["Rewe","Schwarzwälder Schinken","Fleisch & Wurst",0.1,"kg",1.79,2.29,1.49,2.49,14.90],
+  ["Kaufland","Schweinenackensteaks","Fleisch & Wurst",1.0,"kg",4.99,7.99,4.99,8.49,null],
+  ["Edeka","Wiener Würstchen","Fleisch & Wurst",0.4,"kg",3.49,3.79,2.99,3.99,6.23],
+  ["Metro","Lachsfilet TK","Fisch",1.0,"kg",14.99,19.99,13.99,19.99,null],
+  ["Lidl","Räucherlachs","Fisch",0.2,"kg",2.99,3.99,2.79,3.99,null],
+  ["Aldi","Äpfel Elstar","Obst & Gemüse",2.0,"kg",2.49,3.29,1.99,3.49,null],
+  ["Rewe","Erdbeeren","Obst & Gemüse",0.5,"kg",2.22,3.49,1.99,3.99,null],
+  ["Kaufland","Bananen","Obst & Gemüse",1.0,"kg",1.11,1.39,0.99,1.49,null],
+  ["Edeka","Strauchtomaten","Obst & Gemüse",0.5,"kg",1.49,1.99,0.99,2.29,null],
+  ["Lidl","Avocado","Obst & Gemüse",2,"stk",1.49,1.99,1.29,2.19,null],
+  ["Rewe","Weihenstephan H-Milch 3,5 %","Milch & Käse",1.0,"l",1.39,1.69,1.19,1.79,1.05],
+  ["Aldi","Butter","Milch & Käse",0.25,"kg",1.89,2.39,1.69,2.49,null],
+  ["Edeka","Bergader Bergbauern Käse","Milch & Käse",0.16,"kg",1.79,2.49,1.69,2.69,11.19],
+  ["Kaufland","Ehrmann Grand Dessert","Milch & Käse",0.2,"kg",0.49,0.79,0.44,0.89,1.95],
+  ["Lidl","Griechischer Joghurt","Milch & Käse",1.0,"kg",2.49,2.79,2.29,2.79,null],
+  ["Aldi","Vollkorntoast","Brot & Backwaren",0.5,"kg",1.19,1.29,0.99,1.29,null],
+  ["Lidl","Laugenbrezeln 6 Stück","Brot & Backwaren",6,"stk",1.49,1.89,1.29,1.89,null],
+  ["Rewe","Barilla Spaghetti","Vorrat",0.5,"kg",1.29,2.29,1.11,2.29,1.58],
+  ["Kaufland","Uncle Ben's Reis","Vorrat",0.5,"kg",1.79,2.79,1.69,2.79,3.18],
+  ["Edeka","Nutella","Vorrat",0.45,"kg",2.99,4.49,2.79,4.49,6.20],
+  ["Metro","Olivenöl extra vergine","Vorrat",5.0,"l",39.90,49.90,37.90,52.90,null],
+  ["Aldi","Kaffee ganze Bohne","Kaffee & Tee",1.0,"kg",11.99,14.99,10.99,14.99,null],
+  ["Rewe","Tchibo Feine Milde","Kaffee & Tee",0.5,"kg",5.99,7.99,4.99,8.49,9.98],
+  ["Kaufland","Lavazza Crema e Gusto","Kaffee & Tee",1.0,"kg",12.99,16.99,10.99,17.99,null],
+  ["Edeka","Coca-Cola 6 × 1,5 l","Getränke",9.0,"l",6.99,9.54,5.99,9.54,0.37],
+  ["Lidl","Mineralwasser 6 × 1,5 l","Getränke",9.0,"l",1.39,1.39,1.39,1.39,null],
+  ["Kaufland","Rothaus Tannenzäpfle 24 × 0,33","Getränke",7.92,"l",16.99,19.99,14.99,21.99,null],
+  ["Metro","Prosecco DOC 6 × 0,75","Getränke",4.5,"l",23.94,29.94,23.94,29.94,null],
+  ["Aldi","Milka Alpenmilch","Süßes & Snacks",0.1,"kg",0.99,1.49,0.89,1.49,4.90],
+  ["Rewe","Funny-frisch Chipsfrisch","Süßes & Snacks",0.15,"kg",1.49,2.29,1.29,2.49,6.60],
+  ["Edeka","Haribo Goldbären","Süßes & Snacks",0.175,"kg",0.88,1.29,0.79,1.39,4.40],
+  ["DM","Ariel Pods 40 WL","Drogerie & Haushalt",40,"stk",11.95,15.95,10.95,15.95,0.16],
+  ["DM","Pampers Baby-Dry Gr. 4","Drogerie & Haushalt",40,"stk",12.45,14.95,11.95,14.95,0.21],
+  ["Kaufland","Zewa Toilettenpapier 16 Rollen","Drogerie & Haushalt",16,"stk",7.99,9.99,6.99,9.99,0.28],
+  ["DM","Nivea Creme 400 ml","Drogerie & Haushalt",0.4,"l",4.95,5.45,4.45,5.45,null],
+  ["Lidl","Fairy Spülmittel","Drogerie & Haushalt",0.9,"l",2.49,2.99,2.29,3.19,1.10],
+].map(([markt,name,kat,menge,einheit,preis,normal,tief,hoch,em])=>({markt,name,kat,menge,einheit,preis,normal,tief,hoch,em}));
+
+const CATS = ["Obst & Gemüse","Fleisch & Wurst","Fisch","Milch & Käse","Brot & Backwaren","Vorrat","Kaffee & Tee","Getränke","Süßes & Snacks","Drogerie & Haushalt"];
+const STORES = ["Aldi","Lidl","Kaufland","Rewe","Edeka","Metro","DM"];
+const eur = v => v.toLocaleString("de-DE",{style:"currency",currency:"EUR"});
+const unitLbl = {kg:"kg",l:"l",stk:"Stück"};
+
+function evaluate(o){
+  const gp = o.preis / o.menge;
+  const saving = o.normal > 0 ? (1 - o.preis/o.normal) : 0;
+  let rating, reason;
+  if (o.em && gp > o.em * 1.15) { rating="bad"; reason="Eigenmarke ist günstiger"; }
+  else if (o.preis <= o.tief + 0.001) { rating="good"; reason="Tiefstpreis der letzten 90 Tage"; }
+  else if (saving < 0.08) { rating="bad"; reason="kaum günstiger als üblich"; }
+  else { rating="ok"; reason="unter Normalpreis"; }
+  const span = o.hoch - o.tief;
+  const pos = span > 0 ? Math.min(1,Math.max(0,(o.preis-o.tief)/span)) : 0;
+  const score = (rating==="good"?2:rating==="ok"?1:0) + saving;
+  return {...o, gp, saving, rating, reason, pos, score};
+}
+const DATA = OFFERS.map(evaluate);
+
+const active = new Set(STORES);
+const storesEl = document.getElementById("stores");
+STORES.forEach(s=>{
+  const b=document.createElement("button");
+  b.className="chip"; b.textContent=s; b.setAttribute("aria-pressed","true");
+  b.onclick=()=>{ active.has(s)?active.delete(s):active.add(s); b.setAttribute("aria-pressed",active.has(s)); render(); };
+  storesEl.appendChild(b);
+});
+["q","rating","sort"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+
+const BADGE = {good:["b-good","🟢 Top-Preis"],ok:["b-ok","🟡 Normales Angebot"],bad:["b-bad","🔴 Kein Schnäppchen"]};
+function card(o){
+  const [cls,lbl]=BADGE[o.rating];
+  const u=unitLbl[o.einheit];
+  return `<div class="card">
+    <div class="top"><div><div class="name">${o.name}</div><div class="store">${o.markt}</div></div>
+      <span class="badge ${cls}" title="${o.reason}">${lbl}</span></div>
+    <div class="price"><strong>${eur(o.preis)}</strong><s>${eur(o.normal)}</s>
+      <span class="unit">${o.saving>0?"−"+Math.round(o.saving*100)+" %":"±0 %"} · ${eur(o.gp)}/${u}</span></div>
+    <div class="bar" title="Position in der 90-Tage-Spanne"><i style="left:${o.pos*100}%"></i></div>
+    <div class="barlbl"><span>Tiefst ${eur(o.tief)}</span><span>Höchst ${eur(o.hoch)}</span></div>
+    <div class="facts">
+      <span>Üblicher Preis</span><b>${eur(o.normal)}</b>
+      ${o.em?`<span>Eigenmarke im Regal</span><b>${eur(o.em)}/${u}</b>`:""}
+      <span>Einschätzung</span><b>${o.reason}</b>
+    </div></div>`;
+}
+
+function render(){
+  const q=document.getElementById("q").value.trim().toLowerCase();
+  const r=document.getElementById("rating").value;
+  const sort=document.getElementById("sort").value;
+  const cmp={score:(a,b)=>b.score-a.score,saving:(a,b)=>b.saving-a.saving,unit:(a,b)=>a.gp-b.gp,name:(a,b)=>a.name.localeCompare(b.name,"de")}[sort];
+  const items=DATA.filter(o=>active.has(o.markt)&&(!r||o.rating===r)&&(!q||o.name.toLowerCase().includes(q)||o.kat.toLowerCase().includes(q)));
+  let html="";
+  for(const c of CATS){
+    const g=items.filter(o=>o.kat===c).sort(cmp);
+    if(!g.length) continue;
+    const top=g.filter(o=>o.rating==="good").length;
+    html+=`<h2>${c} <small>${g.length} Angebote${top?` · ${top} Top`:""}</small></h2><div class="grid">${g.map(card).join("")}</div>`;
+  }
+  document.getElementById("list").innerHTML=html||`<div class="empty">Keine Angebote für diese Filter.</div>`;
+}
+render();
+</script>
+</body>
+</html>

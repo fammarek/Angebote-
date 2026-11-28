@@ -33,6 +33,8 @@ h1{margin:0;font-size:1.5rem}
 input,select{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
 input[type=search]{flex:1 1 200px;min-width:0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+.toggle{display:flex;align-items:center;gap:6px;font-size:.9rem;color:var(--muted)}
+.hint{font-size:.8rem;color:var(--accent)}
 .chip{border:1px solid var(--line);background:var(--chip);color:var(--text);border-radius:999px;padding:4px 11px;font-size:.85rem;cursor:pointer;user-select:none}
 .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 main{max-width:1100px;margin:0 auto;padding:8px 16px 40px}
@@ -42,7 +44,8 @@ h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
 .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
-.name{font-weight:600}
+.top>div{min-width:0}
+.name{font-weight:600;overflow-wrap:anywhere}
 .store{font-size:.78rem;color:var(--muted)}
 .badge{font-size:.75rem;font-weight:600;padding:3px 8px;border-radius:999px;white-space:nowrap}
 .b-good{background:var(--good-bg);color:var(--good)}
@@ -57,6 +60,7 @@ h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
 .bar i{position:absolute;top:-4px;width:3px;height:14px;background:var(--text);border-radius:2px;transform:translateX(-50%)}
 .barlbl{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted)}
 .facts{font-size:.82rem;color:var(--muted);display:grid;grid-template-columns:1fr auto;gap:2px 10px}
+.facts span{white-space:nowrap}
 .facts b{color:var(--text);font-weight:500;text-align:right}
 .empty{color:var(--muted);padding:30px 0;text-align:center}
 footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:.82rem}
@@ -78,6 +82,8 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
     <option value="bad">🔴 Nur keine Schnäppchen</option>
     <option value="neu">⚪ Nur ohne Vergleichspreis</option>
   </select>
+  <select id="cat"><option value="">Alle Kategorien</option></select>
+  <label class="toggle"><input type="checkbox" id="nonfood"> Non-Food zeigen</label>
   <select id="sort">
     <option value="score">Sortierung: beste Deals zuerst</option>
     <option value="saving">Größte Ersparnis in %</option>
@@ -106,6 +112,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 const eur = v => v==null ? "–" : v.toLocaleString("de-DE",{style:"currency",currency:"EUR"});
 const unitLbl = {kg:"kg",l:"l",stk:"Stück"};
 const BADGE = {good:["b-good","🟢 Top-Preis"],ok:["b-ok","🟡 Normales Angebot"],bad:["b-bad","🔴 Kein Schnäppchen"],neu:["b-neu","⚪ Neu"]};
+const fmtDate = s => s ? s.slice(8,10)+"."+s.slice(5,7)+"." : "";
 const RANK = {good:2,ok:1,neu:0.5,bad:0};
 let DATA=[], CATS=[], active=new Set();
 
@@ -121,15 +128,16 @@ function card(o){
   const u=unitLbl[o.einheit];
   const pos = (o.tief!=null && o.hoch>o.tief) ? Math.min(1,Math.max(0,(o.preis-o.tief)/(o.hoch-o.tief))) : null;
   return `<div class="card">
-    <div class="top"><div><div class="name">${o.name}</div><div class="store">${o.markt}${o.menge_text?" · "+o.menge_text:""}</div></div>
+    <div class="top"><div><div class="name">${o.name}</div><div class="store">${o.markt}${o.packung?" · "+o.packung:""}${o.gueltig_von?" · "+fmtDate(o.gueltig_von)+"–"+fmtDate(o.gueltig_bis):""}</div></div>
       <span class="badge ${cls}" title="${o.grund}">${lbl}</span></div>
     <div class="price"><strong>${eur(o.preis)}</strong>${o.normal>o.preis?`<s>${eur(o.normal)}</s>`:""}
       <span class="unit">${o.ersparnis!=null?"−"+Math.max(0,Math.round(o.ersparnis*100))+" %":""}${o.grundpreis?` · ${eur(o.grundpreis)}/${u}`:""}</span></div>
     ${pos!=null?`<div class="bar" title="Position in der 90-Tage-Spanne"><i style="left:${pos*100}%"></i></div>
     <div class="barlbl"><span>Tiefst ${eur(o.tief)}</span><span>Höchst ${eur(o.hoch)}</span></div>`:""}
+    ${o.hinweis?`<div class="hint">${o.hinweis}</div>`:""}
     <div class="facts">
       <span>Üblicher Preis</span><b>${eur(o.normal)}</b>
-      <span>Bisher gesehen</span><b>${o.beobachtungen}× in 90 Tagen</b>
+      <span>Bisher gesehen</span><b>${o.beobachtungen?o.beobachtungen+"× in 90 Tagen":"erstes Mal"}</b>
       <span>Einschätzung</span><b>${o.grund}</b>
     </div></div>`;
 }
@@ -138,11 +146,13 @@ function render(){
   const q=document.getElementById("q").value.trim().toLowerCase();
   const r=document.getElementById("rating").value;
   const sort=document.getElementById("sort").value;
+  const cat=document.getElementById("cat").value;
+  const nf=document.getElementById("nonfood").checked;
   const cmp={score:(a,b)=>(RANK[b.rating]+(b.ersparnis||0))-(RANK[a.rating]+(a.ersparnis||0)),
     saving:(a,b)=>(b.ersparnis||0)-(a.ersparnis||0),
     unit:(a,b)=>(a.grundpreis??1e9)-(b.grundpreis??1e9),
     name:(a,b)=>a.name.localeCompare(b.name,"de")}[sort];
-  const items=DATA.filter(o=>active.has(o.markt)&&(!r||o.rating===r)&&(!q||o.name.toLowerCase().includes(q)||o.kategorie.toLowerCase().includes(q)));
+  const items=DATA.filter(o=>active.has(o.markt)&&(cat?o.kategorie===cat:(nf||o.kategorie!=="Non-Food"))&&(!r||o.rating===r)&&(!q||o.name.toLowerCase().includes(q)||o.kategorie.toLowerCase().includes(q)));
   let html="";
   for(const c of CATS){
     const g=items.filter(o=>o.kategorie===c).sort(cmp);
@@ -169,7 +179,9 @@ function render(){
     b.onclick=()=>{ active.has(s)?active.delete(s):active.add(s); b.setAttribute("aria-pressed",active.has(s)); render(); };
     storesEl.appendChild(b);
   });
-  ["q","rating","sort"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+  const catEl=document.getElementById("cat");
+  CATS.filter(c=>DATA.some(o=>o.kategorie===c)).forEach(c=>catEl.add(new Option(c,c)));
+  ["q","rating","sort","cat","nonfood"].forEach(id=>document.getElementById(id).addEventListener("input",render));
   render();
 })();
 </script>

@@ -87,14 +87,19 @@ def build(run_date, sources=None, history_file=HISTORY_FILE, out_file=OUT_FILE):
     today = run_date.isoformat()
     cutoff = (run_date - timedelta(days=WINDOW_DAYS)).isoformat()
 
+    # Neueste Angebotswoche zuerst, damit sie bei Dubletten gewinnt; Abgelaufenes weglassen
+    raw = [o for o in raw if not o.get("gueltig_bis") or o["gueltig_bis"] >= today]
+    raw.sort(key=lambda o: o.get("gueltig_von") or "", reverse=True)
+
     offers, seen = [], set()
     for o in raw:
         if not o.get("preis") or o["markt"] not in MAERKTE:
             continue
-        key = product_key(o["markt"], o["name"])
-        if key in seen:
+        key = product_key(o["markt"], str(o["id"])) if o.get("id") else product_key(o["markt"], o["name"])
+        same = (o["markt"], o["name"].lower(), o["preis"], o.get("packung"))
+        if key in seen or same in seen:
             continue
-        seen.add(key)
+        seen.update((key, same))
 
         qty = parse_quantity(o.get("menge_text") or o["name"])
         menge, einheit = qty if qty else (None, None)
@@ -102,10 +107,12 @@ def build(run_date, sources=None, history_file=HISTORY_FILE, out_file=OUT_FILE):
         ev = evaluate(o, prior)
 
         offers.append({
-            "markt": o["markt"], "name": o["name"], "kategorie": categorize(o["name"]),
+            "markt": o["markt"], "name": o["name"], "kategorie": o.get("kategorie") or categorize(o["name"], o.get("beschreibung")),
             "preis": o["preis"], "menge": menge, "einheit": einheit, "menge_text": o.get("menge_text"),
             "grundpreis": round(o["preis"] / menge, 2) if menge else None,
             "gueltig_von": o.get("gueltig_von"), "gueltig_bis": o.get("gueltig_bis"),
+            "packung": o.get("packung"), "beschreibung": o.get("beschreibung"),
+            "hinweis": o.get("hinweis"), "bild": o.get("bild"),
             **ev,
         })
 

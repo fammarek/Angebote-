@@ -14,6 +14,17 @@ nach Kategorie sortiert und bewertet: Ist der Preis wirklich gut?
 | `index.html` | Die Webseite. Lädt `data/offers.json` (oder solange es die nicht gibt, `data/demo-offers.json`). |
 | `.github/workflows/update.yml` | Läuft jeden Montag automatisch und committet die neuen Daten. |
 
+## Datenquellen
+
+| Markt | Stand | Quelle |
+|---|---|---|
+| Kaufland | ✅ vollständig | Öffentliche Angebotsseite, gefiltert auf Filiale Fellbach (DE4510). Mit Normalpreis, Grundpreis und Kategorie. |
+| Lidl | ⚠️ teilweise | Offizieller Prospekt-Server. Strukturiert nur Non-Food, Wein und Spirituosen, keine frischen Lebensmittel. |
+| Aldi Süd, Rewe, Edeka, Metro | ❌ blockiert | Die Webseiten sperren automatische Abrufe mit einem Bot-Schutz. Wird nicht umgangen. |
+| DM | ❌ offen | Kein wöchentlicher Prospekt mit strukturierten Daten gefunden. |
+
+Hinweis zu Kaufland: Der „alte Preis“ ist teils der niedrigste Preis der letzten 30 Tage (gesetzliche Angabe), teils der vorherige Preis.
+
 ## Bewertung
 
 - 🟢 **Top-Preis**: mindestens 8 % unter Normalpreis und auf/unter dem Tiefstpreis der letzten 90 Tage

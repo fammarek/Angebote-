@@ -17,6 +17,7 @@ _NUM = r"(\d+(?:[.,]\d+)?)"
 _UNIT = r"(kg|gr|g|ltr|liter|l|ml|cl|stück|stk|st|rollen|wl|tabs|pods|beutel|dose)\b"
 _MULTI = re.compile(_NUM + r"\s*[x×]\s*" + _NUM + r"\s*" + _UNIT, re.I)
 _SINGLE = re.compile(_NUM + r"\s*-?\s*" + _UNIT, re.I)
+_PER = re.compile(r"\bje\s+(kg|l|liter|stück|stk)\b", re.I)
 
 
 def _num(s):
@@ -43,4 +44,7 @@ def parse_quantity(text):
     if m:
         base, factor = _FACTORS[m.group(2)]
         return round(_num(m.group(1)) * factor, 6), base
+    m = _PER.search(t)
+    if m:
+        return 1.0, _FACTORS[m.group(1)][0]
     return None

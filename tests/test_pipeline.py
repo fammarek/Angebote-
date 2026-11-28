@@ -18,6 +18,8 @@ class Units(unittest.TestCase):
         self.assertEqual(parse_quantity("16 Rollen"), (16.0, "stk"))
         self.assertEqual(parse_quantity("1-kg-Packung"), (1.0, "kg"))
         self.assertIsNone(parse_quantity("Bananen lose"))
+        self.assertEqual(parse_quantity("je kg"), (1.0, "kg"))
+        self.assertEqual(parse_quantity("je Stück"), (1.0, "stk"))
 
 
 class Categories(unittest.TestCase):

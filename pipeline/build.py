@@ -1,0 +1,135 @@
+"""Angebote einsammeln, Preisgeschichte fortschreiben, bewerten und data/offers.json schreiben.
+
+Aufruf:  python -m pipeline.build [--datum JJJJ-MM-TT]
+"""
+import argparse
+import json
+import re
+import statistics
+import sys
+from datetime import date, timedelta
+from pathlib import Path
+
+from .categories import ORDER, categorize
+from .sources import SOURCES
+from .units import parse_quantity
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+HISTORY_FILE = DATA / "history.json"
+OUT_FILE = DATA / "offers.json"
+PLZ = "70734"
+MAERKTE = ["Aldi", "Lidl", "Kaufland", "Rewe", "Edeka", "Metro", "DM"]
+WINDOW_DAYS = 90
+
+
+def product_key(markt, name):
+    n = re.sub(r"[^a-z0-9äöüß]+", " ", name.lower()).strip()
+    return f"{markt.lower()}|{n}"
+
+
+def load_json(path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return default
+
+
+def evaluate(offer, prior):
+    """Bewertung eines Angebots anhand früherer Beobachtungen (ohne den aktuellen Lauf)."""
+    preis = offer["preis"]
+    prior_prices = [p["preis"] for p in prior]
+    prior_regular = [p["regulaer"] for p in prior if p.get("regulaer")]
+
+    normal = offer.get("regulaer") or (max(prior_regular) if prior_regular else None)
+    if normal is None and len(prior_prices) >= 3:
+        normal = statistics.median(prior_prices)
+
+    tief = min(prior_prices) if prior_prices else None
+    hoch = max(prior_prices + prior_regular) if prior_prices else None
+    saving = (1 - preis / normal) if normal else None
+
+    if prior_prices:
+        if saving is not None and saving < 0.08:
+            rating, reason = "bad", "kaum günstiger als üblich"
+        elif preis <= tief + 0.001:
+            rating, reason = "good", f"Tiefstpreis der letzten {WINDOW_DAYS} Tage"
+        elif preis > statistics.median(prior_prices) + 0.001:
+            rating, reason = "bad", "teurer als sonst im Angebot"
+        else:
+            rating, reason = "ok", "unter Normalpreis, aber nicht am Tiefstpreis"
+    elif saving is not None:
+        if saving >= 0.30:
+            rating = "good"
+        elif saving >= 0.10:
+            rating = "ok"
+        else:
+            rating = "bad"
+        reason = f"−{round(saving * 100)} % zum Normalpreis (noch keine Preisgeschichte)"
+    else:
+        rating, reason = "neu", "noch kein Vergleichspreis vorhanden"
+
+    return {"normal": normal, "tief": tief, "hoch": hoch, "ersparnis": saving,
+            "rating": rating, "grund": reason, "beobachtungen": len(prior_prices)}
+
+
+def build(run_date, sources=None, history_file=HISTORY_FILE, out_file=OUT_FILE):
+    raw = []
+    for src in (SOURCES if sources is None else sources):
+        try:
+            got = src.fetch()
+            print(f"{src.__name__}: {len(got)} Angebote")
+            raw.extend(got)
+        except Exception as e:  # eine kaputte Quelle soll den Rest nicht stoppen
+            print(f"WARNUNG {src.__name__}: {e}", file=sys.stderr)
+
+    history = load_json(history_file, {})
+    today = run_date.isoformat()
+    cutoff = (run_date - timedelta(days=WINDOW_DAYS)).isoformat()
+
+    offers, seen = [], set()
+    for o in raw:
+        if not o.get("preis") or o["markt"] not in MAERKTE:
+            continue
+        key = product_key(o["markt"], o["name"])
+        if key in seen:
+            continue
+        seen.add(key)
+
+        qty = parse_quantity(o.get("menge_text") or o["name"])
+        menge, einheit = qty if qty else (None, None)
+        prior = [h for h in history.get(key, []) if cutoff <= h["datum"] < today]
+        ev = evaluate(o, prior)
+
+        offers.append({
+            "markt": o["markt"], "name": o["name"], "kategorie": categorize(o["name"]),
+            "preis": o["preis"], "menge": menge, "einheit": einheit, "menge_text": o.get("menge_text"),
+            "grundpreis": round(o["preis"] / menge, 2) if menge else None,
+            "gueltig_von": o.get("gueltig_von"), "gueltig_bis": o.get("gueltig_bis"),
+            **ev,
+        })
+
+        entries = [h for h in history.get(key, []) if h["datum"] != today]
+        entries.append({"datum": today, "preis": o["preis"], "regulaer": o.get("regulaer")})
+        history[key] = entries[-200:]
+
+    offers.sort(key=lambda x: (ORDER.index(x["kategorie"]), x["markt"], x["name"]))
+    out_file.parent.mkdir(parents=True, exist_ok=True)
+    out_file.write_text(json.dumps({"stand": today, "plz": PLZ, "maerkte": MAERKTE,
+                                    "kategorien": ORDER, "angebote": offers},
+                                   ensure_ascii=False, indent=1), encoding="utf-8")
+    history_file.write_text(json.dumps(history, ensure_ascii=False, indent=0, sort_keys=True),
+                            encoding="utf-8")
+    print(f"{len(offers)} Angebote → {out_file}")
+    return offers
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--datum", help="Stichtag (Standard: heute)")
+    args = ap.parse_args()
+    build(date.fromisoformat(args.datum) if args.datum else date.today())
+
+
+if __name__ == "__main__":
+    main()

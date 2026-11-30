@@ -4,6 +4,11 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": 8.49
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": 8.49
 }
 ],
 "kaufland|00010628": [
@@ -39,11 +44,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 3.79
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 3.79
 }
 ],
 "kaufland|00011996": [
 {
 "datum": "2026-11-28",
+"preis": 24.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 24.99,
 "regulaer": null
 }
@@ -67,6 +82,11 @@
 "datum": "2026-11-28",
 "preis": 11.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 11.99,
+"regulaer": null
 }
 ],
 "kaufland|00013407": [
@@ -88,11 +108,21 @@
 "datum": "2026-11-28",
 "preis": 13.98,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 13.98,
+"regulaer": null
 }
 ],
 "kaufland|00013983": [
 {
 "datum": "2026-11-28",
+"preis": 6.79,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 6.79,
 "regulaer": null
 }
@@ -109,11 +139,21 @@
 "datum": "2026-11-28",
 "preis": 3.33,
 "regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
+"preis": 3.33,
+"regulaer": 4.49
 }
 ],
 "kaufland|00014373": [
 {
 "datum": "2026-11-28",
+"preis": 6.99,
+"regulaer": 8.49
+},
+{
+"datum": "2026-11-30",
 "preis": 6.99,
 "regulaer": 8.49
 }
@@ -130,11 +170,21 @@
 "datum": "2026-11-28",
 "preis": 4.49,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.49,
+"regulaer": null
 }
 ],
 "kaufland|00021360": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": 17.99
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": 17.99
 }
@@ -165,11 +215,21 @@
 "datum": "2026-11-28",
 "preis": 18.95,
 "regulaer": 23.49
+},
+{
+"datum": "2026-11-30",
+"preis": 18.95,
+"regulaer": 23.49
 }
 ],
 "kaufland|00100586": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 3.49
 }
@@ -186,6 +246,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.49
 }
 ],
 "kaufland|00103701": [
@@ -200,11 +265,21 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 1.79
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 1.79
 }
 ],
 "kaufland|00105140": [
 {
 "datum": "2026-11-28",
+"preis": 1.39,
+"regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.39,
 "regulaer": 2.49
 }
@@ -214,11 +289,21 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 3.99
 }
 ],
 "kaufland|00124016": [
 {
 "datum": "2026-11-28",
+"preis": 2.79,
+"regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
 "preis": 2.79,
 "regulaer": 3.49
 }
@@ -242,6 +327,11 @@
 "datum": "2026-11-28",
 "preis": 1.11,
 "regulaer": 1.69
+},
+{
+"datum": "2026-11-30",
+"preis": 1.11,
+"regulaer": 1.69
 }
 ],
 "kaufland|00137224": [
@@ -261,6 +351,11 @@
 "kaufland|00152348": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": 5.99
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": 5.99
 }
@@ -284,11 +379,21 @@
 "datum": "2026-11-28",
 "preis": 1.89,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.89,
+"regulaer": 2.49
 }
 ],
 "kaufland|00155739": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 3.39
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 3.39
 }
@@ -303,6 +408,11 @@
 "kaufland|00194724": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 3.19
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 3.19
 }
@@ -326,6 +436,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.29
 }
 ],
 "kaufland|00370488": [
@@ -338,6 +453,11 @@
 "kaufland|00370577": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.99
 }
@@ -361,6 +481,11 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 4.49
 }
 ],
 "kaufland|00371569": [
@@ -368,11 +493,21 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": 1.99
 }
 ],
 "kaufland|00371664": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 2.99
 }
@@ -389,11 +524,21 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": 2.49
 }
 ],
 "kaufland|00373985": [
 {
 "datum": "2026-11-28",
+"preis": 1.59,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.59,
 "regulaer": 1.99
 }
@@ -403,11 +548,21 @@
 "datum": "2026-11-28",
 "preis": 1.59,
 "regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
+"preis": 1.59,
+"regulaer": 2.29
 }
 ],
 "kaufland|00374660": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 1.79
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 1.79
 }
@@ -445,11 +600,21 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": 2.29
 }
 ],
 "kaufland|00398034": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.99
 }
@@ -473,6 +638,11 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": 1.69
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": 1.69
 }
 ],
 "kaufland|00398511": [
@@ -485,6 +655,11 @@
 "kaufland|00398628": [
 {
 "datum": "2026-11-28",
+"preis": 0.79,
+"regulaer": 1.19
+},
+{
+"datum": "2026-11-30",
 "preis": 0.79,
 "regulaer": 1.19
 }
@@ -501,11 +676,21 @@
 "datum": "2026-11-28",
 "preis": 2.49,
 "regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.49,
+"regulaer": 3.49
 }
 ],
 "kaufland|00399105": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.99
 }
@@ -515,11 +700,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 3.49
 }
 ],
 "kaufland|00399287": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 3.79
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 3.79
 }
@@ -557,11 +752,21 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.79
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.79
 }
 ],
 "kaufland|00405019": [
 {
 "datum": "2026-11-28",
+"preis": 0.79,
+"regulaer": 1.49
+},
+{
+"datum": "2026-11-30",
 "preis": 0.79,
 "regulaer": 1.49
 }
@@ -578,6 +783,11 @@
 "datum": "2026-11-28",
 "preis": 1.59,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.59,
+"regulaer": 1.99
 }
 ],
 "kaufland|00416065": [
@@ -590,6 +800,11 @@
 "kaufland|00419200": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": 1.45
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": 1.45
 }
@@ -620,6 +835,11 @@
 "datum": "2026-11-28",
 "preis": 0.29,
 "regulaer": 0.89
+},
+{
+"datum": "2026-11-30",
+"preis": 0.29,
+"regulaer": 0.89
 }
 ],
 "kaufland|00428631": [
@@ -648,6 +868,11 @@
 "datum": "2026-11-28",
 "preis": 0.44,
 "regulaer": 0.99
+},
+{
+"datum": "2026-11-30",
+"preis": 0.44,
+"regulaer": 0.99
 }
 ],
 "kaufland|00502221": [
@@ -660,6 +885,11 @@
 "kaufland|00508606": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 2.99
 }
@@ -676,6 +906,11 @@
 "datum": "2026-11-28",
 "preis": 2.49,
 "regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.49,
+"regulaer": 4.49
 }
 ],
 "kaufland|00600235": [
@@ -683,11 +918,21 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 3.29
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 3.29
 }
 ],
 "kaufland|00600310": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 3.29
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 3.29
 }
@@ -711,6 +956,11 @@
 "datum": "2026-11-28",
 "preis": 2.22,
 "regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.22,
+"regulaer": 2.99
 }
 ],
 "kaufland|00801142": [
@@ -732,6 +982,11 @@
 "datum": "2026-11-28",
 "preis": 2.49,
 "regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.49,
+"regulaer": 2.99
 }
 ],
 "kaufland|00802629": [
@@ -746,11 +1001,21 @@
 "datum": "2026-11-28",
 "preis": 2.69,
 "regulaer": 5.79
+},
+{
+"datum": "2026-11-30",
+"preis": 2.69,
+"regulaer": 5.79
 }
 ],
 "kaufland|00806349": [
 {
 "datum": "2026-11-28",
+"preis": 1.79,
+"regulaer": 3.69
+},
+{
+"datum": "2026-11-30",
 "preis": 1.79,
 "regulaer": 3.69
 }
@@ -809,6 +1074,11 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 1.99
 }
 ],
 "kaufland|00854786": [
@@ -830,11 +1100,21 @@
 "datum": "2026-11-28",
 "preis": 1.69,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.69,
+"regulaer": 1.99
 }
 ],
 "kaufland|00866463": [
 {
 "datum": "2026-11-28",
+"preis": 39.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 39.99,
 "regulaer": null
 }
@@ -844,11 +1124,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": null
 }
 ],
 "kaufland|00875991": [
 {
 "datum": "2026-11-28",
+"preis": 17.99,
+"regulaer": 25.0
+},
+{
+"datum": "2026-11-30",
 "preis": 17.99,
 "regulaer": 25.0
 }
@@ -872,6 +1162,11 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 4.49
 }
 ],
 "kaufland|00887458": [
@@ -886,6 +1181,11 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 5.79
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 5.79
 }
 ],
 "kaufland|00900691": [
@@ -898,6 +1198,11 @@
 "kaufland|00908671": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": 27.99
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": 27.99
 }
@@ -921,11 +1226,21 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 1.79
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 1.79
 }
 ],
 "kaufland|00918848": [
 {
 "datum": "2026-11-28",
+"preis": 7.49,
+"regulaer": 8.99
+},
+{
+"datum": "2026-11-30",
 "preis": 7.49,
 "regulaer": 8.99
 }
@@ -956,6 +1271,11 @@
 "datum": "2026-11-28",
 "preis": 2.49,
 "regulaer": 3.69
+},
+{
+"datum": "2026-11-30",
+"preis": 2.49,
+"regulaer": 3.69
 }
 ],
 "kaufland|00938904": [
@@ -970,11 +1290,21 @@
 "datum": "2026-11-28",
 "preis": 6.99,
 "regulaer": 14.99
+},
+{
+"datum": "2026-11-30",
+"preis": 6.99,
+"regulaer": 14.99
 }
 ],
 "kaufland|00945544": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": 1.79
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": 1.79
 }
@@ -984,11 +1314,21 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": 2.49
 }
 ],
 "kaufland|00952294": [
 {
 "datum": "2026-11-28",
+"preis": 1.79,
+"regulaer": 2.69
+},
+{
+"datum": "2026-11-30",
 "preis": 1.79,
 "regulaer": 2.69
 }
@@ -998,11 +1338,21 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": 2.79
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": 2.79
 }
 ],
 "kaufland|00952306": [
 {
 "datum": "2026-11-28",
+"preis": 1.69,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.69,
 "regulaer": 1.99
 }
@@ -1026,6 +1376,11 @@
 "datum": "2026-11-28",
 "preis": 1.11,
 "regulaer": 1.59
+},
+{
+"datum": "2026-11-30",
+"preis": 1.11,
+"regulaer": 1.59
 }
 ],
 "kaufland|00959277": [
@@ -1047,11 +1402,21 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": 1.59
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": 1.59
 }
 ],
 "kaufland|00967893": [
 {
 "datum": "2026-11-28",
+"preis": 29.99,
+"regulaer": 39.99
+},
+{
+"datum": "2026-11-30",
 "preis": 29.99,
 "regulaer": 39.99
 }
@@ -1068,11 +1433,21 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 2.49
 }
 ],
 "kaufland|00970065": [
 {
 "datum": "2026-11-28",
+"preis": 10.99,
+"regulaer": 14.49
+},
+{
+"datum": "2026-11-30",
 "preis": 10.99,
 "regulaer": 14.49
 }
@@ -1082,11 +1457,21 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 5.49
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 5.49
 }
 ],
 "kaufland|00972121": [
 {
 "datum": "2026-11-28",
+"preis": 1.69,
+"regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.69,
 "regulaer": 2.49
 }
@@ -1101,6 +1486,11 @@
 "kaufland|00972859": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": 1.25
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": 1.25
 }
@@ -1124,11 +1514,21 @@
 "datum": "2026-11-28",
 "preis": 2.59,
 "regulaer": 3.25
+},
+{
+"datum": "2026-11-30",
+"preis": 2.59,
+"regulaer": 3.25
 }
 ],
 "kaufland|00982465": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 3.29
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 3.29
 }
@@ -1138,6 +1538,11 @@
 "datum": "2026-11-28",
 "preis": 0.95,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.95,
+"regulaer": null
 }
 ],
 "kaufland|00982902": [
@@ -1145,11 +1550,21 @@
 "datum": "2026-11-28",
 "preis": 0.49,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.49,
+"regulaer": null
 }
 ],
 "kaufland|00983335": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 3.69
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 3.69
 }
@@ -1173,11 +1588,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": 6.29
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": 6.29
 }
 ],
 "kaufland|00988372": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 1.69
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 1.69
 }
@@ -1194,11 +1619,21 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": 8.49
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": 8.49
 }
 ],
 "kaufland|00995370": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 1.99
 }
@@ -1215,11 +1650,21 @@
 "datum": "2026-11-28",
 "preis": 34.99,
 "regulaer": 44.99
+},
+{
+"datum": "2026-11-30",
+"preis": 34.99,
+"regulaer": 44.99
 }
 ],
 "kaufland|00997161": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": 1.99
 }
@@ -1250,6 +1695,11 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 1.89
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 1.89
 }
 ],
 "kaufland|01012159": [
@@ -1264,11 +1714,21 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 1.99
 }
 ],
 "kaufland|01016729": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": 1.89
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": 1.89
 }
@@ -1299,11 +1759,21 @@
 "datum": "2026-11-28",
 "preis": 1.11,
 "regulaer": 1.35
+},
+{
+"datum": "2026-11-30",
+"preis": 1.11,
+"regulaer": 1.35
 }
 ],
 "kaufland|01026697": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 3.79
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 3.79
 }
@@ -1318,6 +1788,11 @@
 "kaufland|01035998": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": 5.99
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": 5.99
 }
@@ -1341,11 +1816,21 @@
 "datum": "2026-11-28",
 "preis": 0.89,
 "regulaer": 1.19
+},
+{
+"datum": "2026-11-30",
+"preis": 0.89,
+"regulaer": 1.19
 }
 ],
 "kaufland|01042891": [
 {
 "datum": "2026-11-28",
+"preis": 0.89,
+"regulaer": 1.19
+},
+{
+"datum": "2026-11-30",
 "preis": 0.89,
 "regulaer": 1.19
 }
@@ -1376,6 +1861,11 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": 2.39
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": 2.39
 }
 ],
 "kaufland|01053150": [
@@ -1397,11 +1887,21 @@
 "datum": "2026-11-28",
 "preis": 1.69,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.69,
+"regulaer": 1.99
 }
 ],
 "kaufland|01055201": [
 {
 "datum": "2026-11-28",
+"preis": 3.0,
+"regulaer": 5.07
+},
+{
+"datum": "2026-11-30",
 "preis": 3.0,
 "regulaer": 5.07
 }
@@ -1418,6 +1918,11 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 1.99
 }
 ],
 "kaufland|01059366": [
@@ -1432,6 +1937,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.99
 }
 ],
 "kaufland|01063525": [
@@ -1439,11 +1949,21 @@
 "datum": "2026-11-28",
 "preis": 4.44,
 "regulaer": 5.69
+},
+{
+"datum": "2026-11-30",
+"preis": 4.44,
+"regulaer": 5.69
 }
 ],
 "kaufland|01065725": [
 {
 "datum": "2026-11-28",
+"preis": 8.0,
+"regulaer": 9.48
+},
+{
+"datum": "2026-11-30",
 "preis": 8.0,
 "regulaer": 9.48
 }
@@ -1460,11 +1980,21 @@
 "datum": "2026-11-28",
 "preis": 34.99,
 "regulaer": 49.99
+},
+{
+"datum": "2026-11-30",
+"preis": 34.99,
+"regulaer": 49.99
 }
 ],
 "kaufland|01080780": [
 {
 "datum": "2026-11-28",
+"preis": 0.75,
+"regulaer": 0.89
+},
+{
+"datum": "2026-11-30",
 "preis": 0.75,
 "regulaer": 0.89
 }
@@ -1474,11 +2004,21 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": 1.19
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": 1.19
 }
 ],
 "kaufland|01082526": [
 {
 "datum": "2026-11-28",
+"preis": 2.99,
+"regulaer": 3.95
+},
+{
+"datum": "2026-11-30",
 "preis": 2.99,
 "regulaer": 3.95
 }
@@ -1493,6 +2033,11 @@
 "kaufland|01091481": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": 10.85
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": 10.85
 }
@@ -1516,6 +2061,11 @@
 "datum": "2026-11-28",
 "preis": 1.59,
 "regulaer": 1.79
+},
+{
+"datum": "2026-11-30",
+"preis": 1.59,
+"regulaer": 1.79
 }
 ],
 "kaufland|01099812": [
@@ -1528,6 +2078,11 @@
 "kaufland|01102490": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 1.99
 }
@@ -1551,6 +2106,11 @@
 "datum": "2026-11-28",
 "preis": 1.89,
 "regulaer": 2.79
+},
+{
+"datum": "2026-11-30",
+"preis": 1.89,
+"regulaer": 2.79
 }
 ],
 "kaufland|01106604": [
@@ -1558,11 +2118,21 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": 2.29
 }
 ],
 "kaufland|01107521": [
 {
 "datum": "2026-11-28",
+"preis": 1.79,
+"regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.79,
 "regulaer": 2.99
 }
@@ -1586,11 +2156,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 4.49
 }
 ],
 "kaufland|01109649": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.59
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.59
 }
@@ -1635,6 +2215,11 @@
 "datum": "2026-11-28",
 "preis": 0.89,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.89,
+"regulaer": null
 }
 ],
 "kaufland|01116348": [
@@ -1656,6 +2241,11 @@
 "datum": "2026-11-28",
 "preis": 0.89,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.89,
+"regulaer": null
 }
 ],
 "kaufland|01118154": [
@@ -1663,11 +2253,21 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.49
 }
 ],
 "kaufland|01120132": [
 {
 "datum": "2026-11-28",
+"preis": 0.79,
+"regulaer": 0.89
+},
+{
+"datum": "2026-11-30",
 "preis": 0.79,
 "regulaer": 0.89
 }
@@ -1684,11 +2284,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 3.89
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 3.89
 }
 ],
 "kaufland|01125277": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.49
 }
@@ -1705,6 +2315,11 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 3.99
 }
 ],
 "kaufland|01125670": [
@@ -1719,11 +2334,21 @@
 "datum": "2026-11-28",
 "preis": 5.49,
 "regulaer": 9.49
+},
+{
+"datum": "2026-11-30",
+"preis": 5.49,
+"regulaer": 9.49
 }
 ],
 "kaufland|01126864": [
 {
 "datum": "2026-11-28",
+"preis": 1.29,
+"regulaer": 1.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.29,
 "regulaer": 1.49
 }
@@ -1740,11 +2365,21 @@
 "datum": "2026-11-28",
 "preis": 0.95,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.95,
+"regulaer": null
 }
 ],
 "kaufland|01130587": [
 {
 "datum": "2026-11-28",
+"preis": 1.29,
+"regulaer": 1.69
+},
+{
+"datum": "2026-11-30",
 "preis": 1.29,
 "regulaer": 1.69
 }
@@ -1761,11 +2396,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 3.99
 }
 ],
 "kaufland|01134564": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 3.49
 }
@@ -1787,6 +2432,11 @@
 "kaufland|01144876": [
 {
 "datum": "2026-11-28",
+"preis": 3.79,
+"regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
 "preis": 3.79,
 "regulaer": 4.99
 }
@@ -1824,11 +2474,21 @@
 "datum": "2026-11-28",
 "preis": 17.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 17.99,
+"regulaer": null
 }
 ],
 "kaufland|01152816": [
 {
 "datum": "2026-11-28",
+"preis": 1.69,
+"regulaer": 2.69
+},
+{
+"datum": "2026-11-30",
 "preis": 1.69,
 "regulaer": 2.69
 }
@@ -1852,11 +2512,21 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": 9.99
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": 9.99
 }
 ],
 "kaufland|01156850": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.99
 }
@@ -1880,11 +2550,21 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 4.99
 }
 ],
 "kaufland|01166432": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": 28.99
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": 28.99
 }
@@ -1894,11 +2574,21 @@
 "datum": "2026-11-28",
 "preis": 3.59,
 "regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
+"preis": 3.59,
+"regulaer": 4.49
 }
 ],
 "kaufland|01169539": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.69
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.69
 }
@@ -1915,6 +2605,11 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": 2.49
 }
 ],
 "kaufland|01174486": [
@@ -1922,11 +2617,21 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": null
 }
 ],
 "kaufland|01174532": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 2.29
 }
@@ -1943,11 +2648,21 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 4.99
 }
 ],
 "kaufland|01178579": [
 {
 "datum": "2026-11-28",
+"preis": 0.79,
+"regulaer": 0.99
+},
+{
+"datum": "2026-11-30",
 "preis": 0.79,
 "regulaer": 0.99
 }
@@ -1971,6 +2686,11 @@
 "datum": "2026-11-28",
 "preis": 3.29,
 "regulaer": 4.19
+},
+{
+"datum": "2026-11-30",
+"preis": 3.29,
+"regulaer": 4.19
 }
 ],
 "kaufland|01187523": [
@@ -1985,11 +2705,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 3.99
 }
 ],
 "kaufland|01187804": [
 {
 "datum": "2026-11-28",
+"preis": 7.77,
+"regulaer": 9.95
+},
+{
+"datum": "2026-11-30",
 "preis": 7.77,
 "regulaer": 9.95
 }
@@ -1999,11 +2729,21 @@
 "datum": "2026-11-28",
 "preis": 0.89,
 "regulaer": 1.29
+},
+{
+"datum": "2026-11-30",
+"preis": 0.89,
+"regulaer": 1.29
 }
 ],
 "kaufland|01193684": [
 {
 "datum": "2026-11-28",
+"preis": 2.99,
+"regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
 "preis": 2.99,
 "regulaer": 3.99
 }
@@ -2020,6 +2760,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.79
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.79
 }
 ],
 "kaufland|01203552": [
@@ -2032,6 +2777,11 @@
 "kaufland|01204017": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.49
 }
@@ -2055,6 +2805,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "kaufland|01208338": [
@@ -2067,6 +2822,11 @@
 "kaufland|01208340": [
 {
 "datum": "2026-11-28",
+"preis": 6.49,
+"regulaer": 8.49
+},
+{
+"datum": "2026-11-30",
 "preis": 6.49,
 "regulaer": 8.49
 }
@@ -2097,6 +2857,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 3.99
 }
 ],
 "kaufland|01214675": [
@@ -2104,11 +2869,21 @@
 "datum": "2026-11-28",
 "preis": 1.39,
 "regulaer": 1.69
+},
+{
+"datum": "2026-11-30",
+"preis": 1.39,
+"regulaer": 1.69
 }
 ],
 "kaufland|01215468": [
 {
 "datum": "2026-11-28",
+"preis": 11.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 11.99,
 "regulaer": null
 }
@@ -2153,11 +2928,21 @@
 "datum": "2026-11-28",
 "preis": 2.22,
 "regulaer": 2.89
+},
+{
+"datum": "2026-11-30",
+"preis": 2.22,
+"regulaer": 2.89
 }
 ],
 "kaufland|01216792": [
 {
 "datum": "2026-11-28",
+"preis": 0.59,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 0.59,
 "regulaer": null
 }
@@ -2216,6 +3001,11 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": 2.99
 }
 ],
 "kaufland|01228527": [
@@ -2230,11 +3020,21 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 1.99
 }
 ],
 "kaufland|01231515": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": 4.99
 }
@@ -2256,6 +3056,11 @@
 "kaufland|01237899": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 2.29
 }
@@ -2286,6 +3091,11 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": null
 }
 ],
 "kaufland|01249813": [
@@ -2300,6 +3110,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.49
 }
 ],
 "kaufland|01252432": [
@@ -2312,6 +3127,11 @@
 "kaufland|01253315": [
 {
 "datum": "2026-11-28",
+"preis": 0.69,
+"regulaer": 0.75
+},
+{
+"datum": "2026-11-30",
 "preis": 0.69,
 "regulaer": 0.75
 }
@@ -2342,11 +3162,21 @@
 "datum": "2026-11-28",
 "preis": 1.19,
 "regulaer": 1.59
+},
+{
+"datum": "2026-11-30",
+"preis": 1.19,
+"regulaer": 1.59
 }
 ],
 "kaufland|01263444": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": 1.29
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": 1.29
 }
@@ -2363,11 +3193,21 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": null
 }
 ],
 "kaufland|01267466": [
 {
 "datum": "2026-11-28",
+"preis": 1.79,
+"regulaer": 2.55
+},
+{
+"datum": "2026-11-30",
 "preis": 1.79,
 "regulaer": 2.55
 }
@@ -2377,11 +3217,21 @@
 "datum": "2026-11-28",
 "preis": 3.79,
 "regulaer": 6.99
+},
+{
+"datum": "2026-11-30",
+"preis": 3.79,
+"regulaer": 6.99
 }
 ],
 "kaufland|01272955": [
 {
 "datum": "2026-11-28",
+"preis": 2.59,
+"regulaer": 4.79
+},
+{
+"datum": "2026-11-30",
 "preis": 2.59,
 "regulaer": 4.79
 }
@@ -2391,11 +3241,21 @@
 "datum": "2026-11-28",
 "preis": 1.69,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.69,
+"regulaer": 2.49
 }
 ],
 "kaufland|01275984": [
 {
 "datum": "2026-11-28",
+"preis": 3.49,
+"regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
 "preis": 3.49,
 "regulaer": 4.49
 }
@@ -2405,11 +3265,21 @@
 "datum": "2026-11-28",
 "preis": 2.79,
 "regulaer": 3.59
+},
+{
+"datum": "2026-11-30",
+"preis": 2.79,
+"regulaer": 3.59
 }
 ],
 "kaufland|01283237": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 2.29
 }
@@ -2433,6 +3303,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 3.49
 }
 ],
 "kaufland|01287904": [
@@ -2447,11 +3322,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": 12.99
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": 12.99
 }
 ],
 "kaufland|01290982": [
 {
 "datum": "2026-11-28",
+"preis": 10.99,
+"regulaer": 13.99
+},
+{
+"datum": "2026-11-30",
 "preis": 10.99,
 "regulaer": 13.99
 }
@@ -2468,11 +3353,21 @@
 "datum": "2026-11-28",
 "preis": 12.95,
 "regulaer": 14.95
+},
+{
+"datum": "2026-11-30",
+"preis": 12.95,
+"regulaer": 14.95
 }
 ],
 "kaufland|01299511": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": null
 }
@@ -2489,6 +3384,11 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 1.89
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 1.89
 }
 ],
 "kaufland|01308025": [
@@ -2503,6 +3403,11 @@
 "datum": "2026-11-28",
 "preis": 1.59,
 "regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.59,
+"regulaer": 3.49
 }
 ],
 "kaufland|01317825": [
@@ -2510,11 +3415,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "kaufland|01342348": [
 {
 "datum": "2026-11-28",
+"preis": 1.59,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.59,
 "regulaer": 1.99
 }
@@ -2545,11 +3460,21 @@
 "datum": "2026-11-28",
 "preis": 5.55,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 5.55,
+"regulaer": null
 }
 ],
 "kaufland|01344626": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 1.99
 }
@@ -2559,11 +3484,21 @@
 "datum": "2026-11-28",
 "preis": 3.29,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 3.29,
+"regulaer": null
 }
 ],
 "kaufland|01352159": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": null
 }
@@ -2580,11 +3515,21 @@
 "datum": "2026-11-28",
 "preis": 0.95,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.95,
+"regulaer": null
 }
 ],
 "kaufland|01356104": [
 {
 "datum": "2026-11-28",
+"preis": 1.15,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 1.15,
 "regulaer": null
 }
@@ -2594,11 +3539,21 @@
 "datum": "2026-11-28",
 "preis": 2.79,
 "regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.79,
+"regulaer": 3.49
 }
 ],
 "kaufland|01363283": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": 1.79
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": 1.79
 }
@@ -2608,11 +3563,21 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 4.99
 }
 ],
 "kaufland|01376876": [
 {
 "datum": "2026-11-28",
+"preis": 0.33,
+"regulaer": 0.39
+},
+{
+"datum": "2026-11-30",
 "preis": 0.33,
 "regulaer": 0.39
 }
@@ -2636,6 +3601,11 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": 6.49
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": 6.49
 }
 ],
 "kaufland|01393510": [
@@ -2643,11 +3613,21 @@
 "datum": "2026-11-28",
 "preis": 4.44,
 "regulaer": 5.49
+},
+{
+"datum": "2026-11-30",
+"preis": 4.44,
+"regulaer": 5.49
 }
 ],
 "kaufland|01394478": [
 {
 "datum": "2026-11-28",
+"preis": 1.29,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.29,
 "regulaer": 1.99
 }
@@ -2678,6 +3658,11 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 4.99
 }
 ],
 "kaufland|01403298": [
@@ -2690,6 +3675,11 @@
 "kaufland|01406576": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -2706,6 +3696,11 @@
 "datum": "2026-11-28",
 "preis": 0.39,
 "regulaer": 0.49
+},
+{
+"datum": "2026-11-30",
+"preis": 0.39,
+"regulaer": 0.49
 }
 ],
 "kaufland|01414067": [
@@ -2713,11 +3708,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 3.79
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 3.79
 }
 ],
 "kaufland|01415434": [
 {
 "datum": "2026-11-28",
+"preis": 2.19,
+"regulaer": 2.59
+},
+{
+"datum": "2026-11-30",
 "preis": 2.19,
 "regulaer": 2.59
 }
@@ -2741,6 +3746,11 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": 2.99
 }
 ],
 "kaufland|01425728": [
@@ -2755,6 +3765,11 @@
 "datum": "2026-11-28",
 "preis": 3.69,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 3.69,
+"regulaer": null
 }
 ],
 "kaufland|01429596": [
@@ -2767,6 +3782,11 @@
 "kaufland|01430903": [
 {
 "datum": "2026-11-28",
+"preis": 1.69,
+"regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
 "preis": 1.69,
 "regulaer": 2.29
 }
@@ -2811,11 +3831,21 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 4.79
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 4.79
 }
 ],
 "kaufland|01451152": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": 5.99
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": 5.99
 }
@@ -2839,6 +3869,11 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": 17.99
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": 17.99
 }
 ],
 "kaufland|01453468": [
@@ -2858,6 +3893,11 @@
 "kaufland|01456868": [
 {
 "datum": "2026-11-28",
+"preis": 5.99,
+"regulaer": 8.99
+},
+{
+"datum": "2026-11-30",
 "preis": 5.99,
 "regulaer": 8.99
 }
@@ -2881,6 +3921,11 @@
 "datum": "2026-11-28",
 "preis": 10.99,
 "regulaer": 17.99
+},
+{
+"datum": "2026-11-30",
+"preis": 10.99,
+"regulaer": 17.99
 }
 ],
 "kaufland|01458448": [
@@ -2900,6 +3945,11 @@
 "kaufland|01460763": [
 {
 "datum": "2026-11-28",
+"preis": 12.99,
+"regulaer": 20.99
+},
+{
+"datum": "2026-11-30",
 "preis": 12.99,
 "regulaer": 20.99
 }
@@ -2930,6 +3980,11 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 4.99
 }
 ],
 "kaufland|01465743": [
@@ -2944,6 +3999,11 @@
 "datum": "2026-11-28",
 "preis": 1.39,
 "regulaer": 1.69
+},
+{
+"datum": "2026-11-30",
+"preis": 1.39,
+"regulaer": 1.69
 }
 ],
 "kaufland|01468670": [
@@ -2951,11 +4011,21 @@
 "datum": "2026-11-28",
 "preis": 11.99,
 "regulaer": 13.99
+},
+{
+"datum": "2026-11-30",
+"preis": 11.99,
+"regulaer": 13.99
 }
 ],
 "kaufland|01468838": [
 {
 "datum": "2026-11-28",
+"preis": 1.39,
+"regulaer": 1.79
+},
+{
+"datum": "2026-11-30",
 "preis": 1.39,
 "regulaer": 1.79
 }
@@ -3049,6 +4119,11 @@
 "datum": "2026-11-28",
 "preis": 2.49,
 "regulaer": 3.79
+},
+{
+"datum": "2026-11-30",
+"preis": 2.49,
+"regulaer": 3.79
 }
 ],
 "kaufland|01478280": [
@@ -3077,6 +4152,11 @@
 "datum": "2026-11-28",
 "preis": 2.49,
 "regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.49,
+"regulaer": 2.99
 }
 ],
 "kaufland|01482069": [
@@ -3091,6 +4171,11 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": 2.19
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": 2.19
 }
 ],
 "kaufland|01482928": [
@@ -3103,6 +4188,11 @@
 "kaufland|01482933": [
 {
 "datum": "2026-11-28",
+"preis": 1.39,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.39,
 "regulaer": 1.99
 }
@@ -3126,6 +4216,11 @@
 "datum": "2026-11-28",
 "preis": 0.74,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.74,
+"regulaer": null
 }
 ],
 "kaufland|01486453": [
@@ -3133,11 +4228,21 @@
 "datum": "2026-11-28",
 "preis": 2.49,
 "regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.49,
+"regulaer": 3.49
 }
 ],
 "kaufland|01486572": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 3.69
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 3.69
 }
@@ -3168,6 +4273,11 @@
 "datum": "2026-11-28",
 "preis": 5.37,
 "regulaer": 7.16
+},
+{
+"datum": "2026-11-30",
+"preis": 5.37,
+"regulaer": 7.16
 }
 ],
 "kaufland|01501980": [
@@ -3182,11 +4292,21 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 5.79
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 5.79
 }
 ],
 "kaufland|01503950": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": 1.99
 }
@@ -3196,11 +4316,21 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": 19.99
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": 19.99
 }
 ],
 "kaufland|01504673": [
 {
 "datum": "2026-11-28",
+"preis": 34.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 34.99,
 "regulaer": null
 }
@@ -3210,11 +4340,21 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": null
 }
 ],
 "kaufland|01505868": [
 {
 "datum": "2026-11-28",
+"preis": 17.99,
+"regulaer": 18.99
+},
+{
+"datum": "2026-11-30",
 "preis": 17.99,
 "regulaer": 18.99
 }
@@ -3231,6 +4371,11 @@
 "datum": "2026-11-28",
 "preis": 5.49,
 "regulaer": 6.99
+},
+{
+"datum": "2026-11-30",
+"preis": 5.49,
+"regulaer": 6.99
 }
 ],
 "kaufland|01507043": [
@@ -3238,11 +4383,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": 13.99
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": 13.99
 }
 ],
 "kaufland|01507860": [
 {
 "datum": "2026-11-28",
+"preis": 0.88,
+"regulaer": 1.09
+},
+{
+"datum": "2026-11-30",
 "preis": 0.88,
 "regulaer": 1.09
 }
@@ -3259,6 +4414,11 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 3.95
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 3.95
 }
 ],
 "kaufland|01509460": [
@@ -3271,6 +4431,11 @@
 "kaufland|01509550": [
 {
 "datum": "2026-11-28",
+"preis": 1.69,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.69,
 "regulaer": 1.99
 }
@@ -3294,11 +4459,21 @@
 "datum": "2026-11-28",
 "preis": 2.79,
 "regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.79,
+"regulaer": 3.49
 }
 ],
 "kaufland|01514331": [
 {
 "datum": "2026-11-28",
+"preis": 1.39,
+"regulaer": 1.55
+},
+{
+"datum": "2026-11-30",
 "preis": 1.39,
 "regulaer": 1.55
 }
@@ -3308,11 +4483,21 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 1.69
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 1.69
 }
 ],
 "kaufland|01521466": [
 {
 "datum": "2026-11-28",
+"preis": 0.69,
+"regulaer": 0.79
+},
+{
+"datum": "2026-11-30",
 "preis": 0.69,
 "regulaer": 0.79
 }
@@ -3322,6 +4507,11 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 1.99
 }
 ],
 "kaufland|01522397": [
@@ -3329,11 +4519,21 @@
 "datum": "2026-11-28",
 "preis": 1.11,
 "regulaer": 1.79
+},
+{
+"datum": "2026-11-30",
+"preis": 1.11,
+"regulaer": 1.79
 }
 ],
 "kaufland|01525747": [
 {
 "datum": "2026-11-28",
+"preis": 3.0,
+"regulaer": 3.57
+},
+{
+"datum": "2026-11-30",
 "preis": 3.0,
 "regulaer": 3.57
 }
@@ -3357,6 +4557,11 @@
 "datum": "2026-11-28",
 "preis": 0.69,
 "regulaer": 0.79
+},
+{
+"datum": "2026-11-30",
+"preis": 0.69,
+"regulaer": 0.79
 }
 ],
 "kaufland|01528340": [
@@ -3371,6 +4576,11 @@
 "datum": "2026-11-28",
 "preis": 0.89,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.89,
+"regulaer": null
 }
 ],
 "kaufland|01531935": [
@@ -3378,11 +4588,21 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": 10.85
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": 10.85
 }
 ],
 "kaufland|01533011": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.69
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.69
 }
@@ -3420,11 +4640,21 @@
 "datum": "2026-11-28",
 "preis": 1.69,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 1.69,
+"regulaer": null
 }
 ],
 "kaufland|01537722": [
 {
 "datum": "2026-11-28",
+"preis": 2.99,
+"regulaer": 3.79
+},
+{
+"datum": "2026-11-30",
 "preis": 2.99,
 "regulaer": 3.79
 }
@@ -3434,11 +4664,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": 11.99
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": 11.99
 }
 ],
 "kaufland|01540624": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 3.25
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 3.25
 }
@@ -3476,6 +4716,11 @@
 "datum": "2026-11-28",
 "preis": 0.49,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.49,
+"regulaer": null
 }
 ],
 "kaufland|01546769": [
@@ -3504,6 +4749,11 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 2.29
 }
 ],
 "kaufland|01701168": [
@@ -3518,6 +4768,11 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": 6.99
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": 6.99
 }
 ],
 "kaufland|01704154": [
@@ -3525,11 +4780,21 @@
 "datum": "2026-11-28",
 "preis": 2.79,
 "regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.79,
+"regulaer": 4.49
 }
 ],
 "kaufland|01708924": [
 {
 "datum": "2026-11-28",
+"preis": 4.44,
+"regulaer": 6.99
+},
+{
+"datum": "2026-11-30",
 "preis": 4.44,
 "regulaer": 6.99
 }
@@ -3546,11 +4811,21 @@
 "datum": "2026-11-28",
 "preis": 3.49,
 "regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
+"preis": 3.49,
+"regulaer": 4.99
 }
 ],
 "kaufland|01782620": [
 {
 "datum": "2026-11-28",
+"preis": 2.99,
+"regulaer": 5.49
+},
+{
+"datum": "2026-11-30",
 "preis": 2.99,
 "regulaer": 5.49
 }
@@ -3560,11 +4835,21 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 4.49
 }
 ],
 "kaufland|01818129": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": 5.49
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": 5.49
 }
@@ -3595,11 +4880,21 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": 7.49
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": 7.49
 }
 ],
 "kaufland|01901677": [
 {
 "datum": "2026-11-28",
+"preis": 2.69,
+"regulaer": 3.69
+},
+{
+"datum": "2026-11-30",
 "preis": 2.69,
 "regulaer": 3.69
 }
@@ -3616,11 +4911,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": 11.49
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": 11.49
 }
 ],
 "kaufland|01904242": [
 {
 "datum": "2026-11-28",
+"preis": 5.99,
+"regulaer": 8.49
+},
+{
+"datum": "2026-11-30",
 "preis": 5.99,
 "regulaer": 8.49
 }
@@ -3630,11 +4935,21 @@
 "datum": "2026-11-28",
 "preis": 11.99,
 "regulaer": 16.99
+},
+{
+"datum": "2026-11-30",
+"preis": 11.99,
+"regulaer": 16.99
 }
 ],
 "kaufland|01917467": [
 {
 "datum": "2026-11-28",
+"preis": 3.88,
+"regulaer": 6.79
+},
+{
+"datum": "2026-11-30",
 "preis": 3.88,
 "regulaer": 6.79
 }
@@ -3644,11 +4959,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 4.79
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 4.79
 }
 ],
 "kaufland|01927706": [
 {
 "datum": "2026-11-28",
+"preis": 5.99,
+"regulaer": 9.49
+},
+{
+"datum": "2026-11-30",
 "preis": 5.99,
 "regulaer": 9.49
 }
@@ -3672,11 +4997,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": 16.49
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": 16.49
 }
 ],
 "kaufland|02005209": [
 {
 "datum": "2026-11-28",
+"preis": 2.77,
+"regulaer": 4.29
+},
+{
+"datum": "2026-11-30",
 "preis": 2.77,
 "regulaer": 4.29
 }
@@ -3714,11 +5049,21 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 2.29
 }
 ],
 "kaufland|02082133": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 3.79
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 3.79
 }
@@ -3770,11 +5115,21 @@
 "datum": "2026-11-28",
 "preis": 27.99,
 "regulaer": 35.99
+},
+{
+"datum": "2026-11-30",
+"preis": 27.99,
+"regulaer": 35.99
 }
 ],
 "kaufland|02164655": [
 {
 "datum": "2026-11-28",
+"preis": 24.99,
+"regulaer": 31.99
+},
+{
+"datum": "2026-11-30",
 "preis": 24.99,
 "regulaer": 31.99
 }
@@ -3784,11 +5139,21 @@
 "datum": "2026-11-28",
 "preis": 29.99,
 "regulaer": 35.99
+},
+{
+"datum": "2026-11-30",
+"preis": 29.99,
+"regulaer": 35.99
 }
 ],
 "kaufland|02182616": [
 {
 "datum": "2026-11-28",
+"preis": 14.79,
+"regulaer": 19.99
+},
+{
+"datum": "2026-11-30",
 "preis": 14.79,
 "regulaer": 19.99
 }
@@ -3798,11 +5163,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": 29.99
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": 29.99
 }
 ],
 "kaufland|02184356": [
 {
 "datum": "2026-11-28",
+"preis": 11.99,
+"regulaer": 15.99
+},
+{
+"datum": "2026-11-30",
 "preis": 11.99,
 "regulaer": 15.99
 }
@@ -3812,6 +5187,11 @@
 "datum": "2026-11-28",
 "preis": 10.99,
 "regulaer": 15.99
+},
+{
+"datum": "2026-11-30",
+"preis": 10.99,
+"regulaer": 15.99
 }
 ],
 "kaufland|02201531": [
@@ -3819,11 +5199,21 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": 18.99
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": 18.99
 }
 ],
 "kaufland|02202323": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": 11.99
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": 11.99
 }
@@ -3847,6 +5237,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": 13.99
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": 13.99
 }
 ],
 "kaufland|02216091": [
@@ -3861,11 +5256,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": 24.99
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": 24.99
 }
 ],
 "kaufland|02250447": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": 14.99
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": 14.99
 }
@@ -3875,11 +5280,21 @@
 "datum": "2026-11-28",
 "preis": 10.99,
 "regulaer": 13.99
+},
+{
+"datum": "2026-11-30",
+"preis": 10.99,
+"regulaer": 13.99
 }
 ],
 "kaufland|02257517": [
 {
 "datum": "2026-11-28",
+"preis": 12.99,
+"regulaer": 14.99
+},
+{
+"datum": "2026-11-30",
 "preis": 12.99,
 "regulaer": 14.99
 }
@@ -3896,6 +5311,11 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": 21.99
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": 21.99
 }
 ],
 "kaufland|02276723": [
@@ -3903,11 +5323,21 @@
 "datum": "2026-11-28",
 "preis": 5.49,
 "regulaer": 6.99
+},
+{
+"datum": "2026-11-30",
+"preis": 5.49,
+"regulaer": 6.99
 }
 ],
 "kaufland|02280907": [
 {
 "datum": "2026-11-28",
+"preis": 10.99,
+"regulaer": 14.99
+},
+{
+"datum": "2026-11-30",
 "preis": 10.99,
 "regulaer": 14.99
 }
@@ -3931,6 +5361,11 @@
 "datum": "2026-11-28",
 "preis": 6.99,
 "regulaer": 9.89
+},
+{
+"datum": "2026-11-30",
+"preis": 6.99,
+"regulaer": 9.89
 }
 ],
 "kaufland|02401210": [
@@ -3945,6 +5380,11 @@
 "datum": "2026-11-28",
 "preis": 3.69,
 "regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
+"preis": 3.69,
+"regulaer": 4.99
 }
 ],
 "kaufland|02401964": [
@@ -3957,6 +5397,11 @@
 "kaufland|02401970": [
 {
 "datum": "2026-11-28",
+"preis": 1.11,
+"regulaer": 1.35
+},
+{
+"datum": "2026-11-30",
 "preis": 1.11,
 "regulaer": 1.35
 }
@@ -3980,11 +5425,21 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": 19.99
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": 19.99
 }
 ],
 "kaufland|02409985": [
 {
 "datum": "2026-11-28",
+"preis": 2.79,
+"regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
 "preis": 2.79,
 "regulaer": 4.99
 }
@@ -4022,6 +5477,11 @@
 "datum": "2026-11-28",
 "preis": 4.44,
 "regulaer": 5.39
+},
+{
+"datum": "2026-11-30",
+"preis": 4.44,
+"regulaer": 5.39
 }
 ],
 "kaufland|02505030": [
@@ -4029,11 +5489,21 @@
 "datum": "2026-11-28",
 "preis": 2.79,
 "regulaer": 3.29
+},
+{
+"datum": "2026-11-30",
+"preis": 2.79,
+"regulaer": 3.29
 }
 ],
 "kaufland|02506046": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.49
 }
@@ -4048,6 +5518,11 @@
 "kaufland|02516235": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": 1.99
 }
@@ -4092,6 +5567,11 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 5.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 5.49
 }
 ],
 "kaufland|02616571": [
@@ -4106,11 +5586,21 @@
 "datum": "2026-11-28",
 "preis": 3.49,
 "regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
+"preis": 3.49,
+"regulaer": 4.99
 }
 ],
 "kaufland|02617402": [
 {
 "datum": "2026-11-28",
+"preis": 2.22,
+"regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
 "preis": 2.22,
 "regulaer": 2.99
 }
@@ -4120,11 +5610,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 3.69
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 3.69
 }
 ],
 "kaufland|02639235": [
 {
 "datum": "2026-11-28",
+"preis": 1.69,
+"regulaer": 3.29
+},
+{
+"datum": "2026-11-30",
 "preis": 1.69,
 "regulaer": 3.29
 }
@@ -4141,6 +5641,11 @@
 "datum": "2026-11-28",
 "preis": 1.11,
 "regulaer": 1.39
+},
+{
+"datum": "2026-11-30",
+"preis": 1.11,
+"regulaer": 1.39
 }
 ],
 "kaufland|02709913": [
@@ -4153,6 +5658,11 @@
 "kaufland|02714053": [
 {
 "datum": "2026-11-28",
+"preis": 0.59,
+"regulaer": 0.89
+},
+{
+"datum": "2026-11-30",
 "preis": 0.59,
 "regulaer": 0.89
 }
@@ -4169,6 +5679,11 @@
 "datum": "2026-11-28",
 "preis": 1.59,
 "regulaer": 1.84
+},
+{
+"datum": "2026-11-30",
+"preis": 1.59,
+"regulaer": 1.84
 }
 ],
 "kaufland|02726891": [
@@ -4176,11 +5691,21 @@
 "datum": "2026-11-28",
 "preis": 2.79,
 "regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.79,
+"regulaer": 3.99
 }
 ],
 "kaufland|02735207": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.35
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.35
 }
@@ -4197,11 +5722,21 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": 1.49
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": 1.49
 }
 ],
 "kaufland|02801957": [
 {
 "datum": "2026-11-28",
+"preis": 1.79,
+"regulaer": 2.39
+},
+{
+"datum": "2026-11-30",
 "preis": 1.79,
 "regulaer": 2.39
 }
@@ -4218,6 +5753,11 @@
 "datum": "2026-11-28",
 "preis": 1.19,
 "regulaer": 1.59
+},
+{
+"datum": "2026-11-30",
+"preis": 1.19,
+"regulaer": 1.59
 }
 ],
 "kaufland|02807758": [
@@ -4232,11 +5772,21 @@
 "datum": "2026-11-28",
 "preis": 3.0,
 "regulaer": 4.44
+},
+{
+"datum": "2026-11-30",
+"preis": 3.0,
+"regulaer": 4.44
 }
 ],
 "kaufland|02815322": [
 {
 "datum": "2026-11-28",
+"preis": 0.89,
+"regulaer": 1.19
+},
+{
+"datum": "2026-11-30",
 "preis": 0.89,
 "regulaer": 1.19
 }
@@ -4253,11 +5803,21 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 1.99
 }
 ],
 "kaufland|02834670": [
 {
 "datum": "2026-11-28",
+"preis": 3.49,
+"regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
 "preis": 3.49,
 "regulaer": 4.99
 }
@@ -4274,6 +5834,11 @@
 "datum": "2026-11-28",
 "preis": 0.77,
 "regulaer": 0.89
+},
+{
+"datum": "2026-11-30",
+"preis": 0.77,
+"regulaer": 0.89
 }
 ],
 "kaufland|02904431": [
@@ -4286,6 +5851,11 @@
 "kaufland|02915684": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 1.85
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 1.85
 }
@@ -4309,6 +5879,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 3.19
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 3.19
 }
 ],
 "kaufland|02981264": [
@@ -4330,6 +5905,11 @@
 "datum": "2026-11-28",
 "preis": 0.69,
 "regulaer": 0.79
+},
+{
+"datum": "2026-11-30",
+"preis": 0.69,
+"regulaer": 0.79
 }
 ],
 "kaufland|03201753": [
@@ -4349,6 +5929,11 @@
 "kaufland|03300223": [
 {
 "datum": "2026-11-28",
+"preis": 5.99,
+"regulaer": 7.55
+},
+{
+"datum": "2026-11-30",
 "preis": 5.99,
 "regulaer": 7.55
 }
@@ -4379,6 +5964,11 @@
 "datum": "2026-11-28",
 "preis": 0.49,
 "regulaer": 0.65
+},
+{
+"datum": "2026-11-30",
+"preis": 0.49,
+"regulaer": 0.65
 }
 ],
 "kaufland|03500390": [
@@ -4393,11 +5983,21 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": 2.79
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": 2.79
 }
 ],
 "kaufland|03537354": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 2.99
 }
@@ -4449,6 +6049,11 @@
 "datum": "2026-11-28",
 "preis": 0.89,
 "regulaer": 1.29
+},
+{
+"datum": "2026-11-30",
+"preis": 0.89,
+"regulaer": 1.29
 }
 ],
 "kaufland|03836095": [
@@ -4463,11 +6068,21 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 2.19
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 2.19
 }
 ],
 "kaufland|03963576": [
 {
 "datum": "2026-11-28",
+"preis": 3.49,
+"regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
 "preis": 3.49,
 "regulaer": 4.49
 }
@@ -4484,6 +6099,11 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": 7.99
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": 7.99
 }
 ],
 "kaufland|04000301": [
@@ -4491,11 +6111,21 @@
 "datum": "2026-11-28",
 "preis": 1.11,
 "regulaer": 1.39
+},
+{
+"datum": "2026-11-30",
+"preis": 1.11,
+"regulaer": 1.39
 }
 ],
 "kaufland|04100669": [
 {
 "datum": "2026-11-28",
+"preis": 1.29,
+"regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.29,
 "regulaer": 2.49
 }
@@ -4510,6 +6140,11 @@
 "kaufland|04724484": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 1.95
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 1.95
 }
@@ -4540,6 +6175,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.75
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.75
 }
 ],
 "kaufland|05107115": [
@@ -4552,6 +6192,11 @@
 "kaufland|06164032": [
 {
 "datum": "2026-11-28",
+"preis": 1.49,
+"regulaer": 1.59
+},
+{
+"datum": "2026-11-30",
 "preis": 1.49,
 "regulaer": 1.59
 }
@@ -4617,6 +6262,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "kaufland|09900307": [
@@ -4629,6 +6279,11 @@
 "kaufland|09904582": [
 {
 "datum": "2026-11-28",
+"preis": 1.69,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 1.69,
 "regulaer": null
 }
@@ -4694,6 +6349,11 @@
 "datum": "2026-11-28",
 "preis": 2.49,
 "regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.49,
+"regulaer": 3.49
 }
 ],
 "kaufland|20089322": [
@@ -4722,6 +6382,11 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "kaufland|20606948": [
@@ -4729,11 +6394,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "kaufland|20613786": [
 {
 "datum": "2026-11-28",
+"preis": 1.19,
+"regulaer": 1.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.19,
 "regulaer": 1.49
 }
@@ -4750,6 +6425,11 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "kaufland|20618278": [
@@ -4764,11 +6444,21 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": 1.99
 }
 ],
 "kaufland|20619838": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -4778,11 +6468,21 @@
 "datum": "2026-11-28",
 "preis": 1.59,
 "regulaer": 1.95
+},
+{
+"datum": "2026-11-30",
+"preis": 1.59,
+"regulaer": 1.95
 }
 ],
 "kaufland|20620235": [
 {
 "datum": "2026-11-28",
+"preis": 1.29,
+"regulaer": 1.75
+},
+{
+"datum": "2026-11-30",
 "preis": 1.29,
 "regulaer": 1.75
 }
@@ -4799,11 +6499,21 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 1.95
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 1.95
 }
 ],
 "kaufland|20620496": [
 {
 "datum": "2026-11-28",
+"preis": 2.49,
+"regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
 "preis": 2.49,
 "regulaer": 3.99
 }
@@ -4813,11 +6523,21 @@
 "datum": "2026-11-28",
 "preis": 24.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 24.99,
+"regulaer": null
 }
 ],
 "kaufland|20623452": [
 {
 "datum": "2026-11-28",
+"preis": 2.99,
+"regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
 "preis": 2.99,
 "regulaer": 3.99
 }
@@ -4832,6 +6552,11 @@
 "kaufland|20624684": [
 {
 "datum": "2026-11-28",
+"preis": 5.99,
+"regulaer": 9.99
+},
+{
+"datum": "2026-11-30",
 "preis": 5.99,
 "regulaer": 9.99
 }
@@ -4855,11 +6580,21 @@
 "datum": "2026-11-28",
 "preis": 17.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 17.99,
+"regulaer": null
 }
 ],
 "kaufland|20626387": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -4869,6 +6604,11 @@
 "datum": "2026-11-28",
 "preis": 29.99,
 "regulaer": 39.99
+},
+{
+"datum": "2026-11-30",
+"preis": 29.99,
+"regulaer": 39.99
 }
 ],
 "kaufland|20656889": [
@@ -4876,11 +6616,21 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 1.99
 }
 ],
 "kaufland|20659745": [
 {
 "datum": "2026-11-28",
+"preis": 23.99,
+"regulaer": 29.99
+},
+{
+"datum": "2026-11-30",
 "preis": 23.99,
 "regulaer": 29.99
 }
@@ -4895,6 +6645,11 @@
 "kaufland|20664236": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": null
 }
@@ -4918,6 +6673,11 @@
 "datum": "2026-11-28",
 "preis": 1.11,
 "regulaer": 1.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.11,
+"regulaer": 1.49
 }
 ],
 "kaufland|20668800": [
@@ -4930,6 +6690,11 @@
 "kaufland|20671783": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -4953,6 +6718,11 @@
 "datum": "2026-11-28",
 "preis": 0.79,
 "regulaer": 0.99
+},
+{
+"datum": "2026-11-30",
+"preis": 0.79,
+"regulaer": 0.99
 }
 ],
 "kaufland|20681471": [
@@ -4960,11 +6730,21 @@
 "datum": "2026-11-28",
 "preis": 4.44,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.44,
+"regulaer": null
 }
 ],
 "kaufland|20681473": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": null
 }
@@ -4981,11 +6761,21 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": null
 }
 ],
 "kaufland|20683585": [
 {
 "datum": "2026-11-28",
+"preis": 0.69,
+"regulaer": 1.49
+},
+{
+"datum": "2026-11-30",
 "preis": 0.69,
 "regulaer": 1.49
 }
@@ -5009,6 +6799,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.49
 }
 ],
 "kaufland|20690718": [
@@ -5016,11 +6811,21 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 1.69
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 1.69
 }
 ],
 "kaufland|20691101": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": 9.99
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": 9.99
 }
@@ -5051,6 +6856,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.49
 }
 ],
 "kaufland|20703733": [
@@ -5072,6 +6882,11 @@
 "datum": "2026-11-28",
 "preis": 2.79,
 "regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.79,
+"regulaer": 3.99
 }
 ],
 "kaufland|20706907": [
@@ -5086,6 +6901,11 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": 9.99
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": 9.99
 }
 ],
 "kaufland|20710876": [
@@ -5098,6 +6918,11 @@
 "kaufland|20711256": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.49
 }
@@ -5135,6 +6960,11 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 2.99
 }
 ],
 "kaufland|20714440": [
@@ -5147,6 +6977,11 @@
 "kaufland|20714741": [
 {
 "datum": "2026-11-28",
+"preis": 2.79,
+"regulaer": 3.29
+},
+{
+"datum": "2026-11-30",
 "preis": 2.79,
 "regulaer": 3.29
 }
@@ -5170,6 +7005,11 @@
 "datum": "2026-11-28",
 "preis": 1.79,
 "regulaer": 2.69
+},
+{
+"datum": "2026-11-30",
+"preis": 1.79,
+"regulaer": 2.69
 }
 ],
 "kaufland|20719745": [
@@ -5191,6 +7031,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.49
 }
 ],
 "kaufland|20736106": [
@@ -5198,11 +7043,21 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": 8.99
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": 8.99
 }
 ],
 "kaufland|20736177": [
 {
 "datum": "2026-11-28",
+"preis": 4.44,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.44,
 "regulaer": null
 }
@@ -5226,6 +7081,11 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": 1.49
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": 1.49
 }
 ],
 "kaufland|20737291": [
@@ -5240,6 +7100,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": 17.45
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": 17.45
 }
 ],
 "kaufland|20744557": [
@@ -5252,6 +7117,11 @@
 "kaufland|20745200": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -5282,6 +7152,11 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": 17.99
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": 17.99
 }
 ],
 "kaufland|20752756": [
@@ -5289,11 +7164,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "kaufland|20754559": [
 {
 "datum": "2026-11-28",
+"preis": 45.99,
+"regulaer": 57.99
+},
+{
+"datum": "2026-11-30",
 "preis": 45.99,
 "regulaer": 57.99
 }
@@ -5317,6 +7202,11 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": 7.45
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": 7.45
 }
 ],
 "kaufland|20761403": [
@@ -5329,6 +7219,11 @@
 "kaufland|20762122": [
 {
 "datum": "2026-11-28",
+"preis": 0.88,
+"regulaer": 1.79
+},
+{
+"datum": "2026-11-30",
 "preis": 0.88,
 "regulaer": 1.79
 }
@@ -5345,11 +7240,21 @@
 "datum": "2026-11-28",
 "preis": 39.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 39.99,
+"regulaer": null
 }
 ],
 "kaufland|20773339": [
 {
 "datum": "2026-11-28",
+"preis": 1.19,
+"regulaer": 1.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.19,
 "regulaer": 1.49
 }
@@ -5366,11 +7271,21 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": null
 }
 ],
 "kaufland|20779324": [
 {
 "datum": "2026-11-28",
+"preis": 24.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 24.99,
 "regulaer": null
 }
@@ -5387,6 +7302,11 @@
 "datum": "2026-11-28",
 "preis": 1.59,
 "regulaer": 1.89
+},
+{
+"datum": "2026-11-30",
+"preis": 1.59,
+"regulaer": 1.89
 }
 ],
 "kaufland|20786091": [
@@ -5394,11 +7314,21 @@
 "datum": "2026-11-28",
 "preis": 1.11,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.11,
+"regulaer": 1.99
 }
 ],
 "kaufland|20787108": [
 {
 "datum": "2026-11-28",
+"preis": 1.69,
+"regulaer": 2.59
+},
+{
+"datum": "2026-11-30",
 "preis": 1.69,
 "regulaer": 2.59
 }
@@ -5429,6 +7359,11 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.99
 }
 ],
 "kaufland|20797263": [
@@ -5441,6 +7376,11 @@
 "kaufland|20798700": [
 {
 "datum": "2026-11-28",
+"preis": 3.33,
+"regulaer": 4.69
+},
+{
+"datum": "2026-11-30",
 "preis": 3.33,
 "regulaer": 4.69
 }
@@ -5457,6 +7397,11 @@
 "datum": "2026-11-28",
 "preis": 2.79,
 "regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.79,
+"regulaer": 3.49
 }
 ],
 "kaufland|20804899": [
@@ -5471,6 +7416,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "kaufland|20804977": [
@@ -5478,11 +7428,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "kaufland|20806383": [
 {
 "datum": "2026-11-28",
+"preis": 1.79,
+"regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
 "preis": 1.79,
 "regulaer": 2.29
 }
@@ -5499,6 +7459,11 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": 9.45
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": 9.45
 }
 ],
 "kaufland|20817892": [
@@ -5511,6 +7476,11 @@
 "kaufland|20818498": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": null
 }
@@ -5541,11 +7511,21 @@
 "datum": "2026-11-28",
 "preis": 0.77,
 "regulaer": 1.19
+},
+{
+"datum": "2026-11-30",
+"preis": 0.77,
+"regulaer": 1.19
 }
 ],
 "kaufland|20826161": [
 {
 "datum": "2026-11-28",
+"preis": 0.79,
+"regulaer": 0.99
+},
+{
+"datum": "2026-11-30",
 "preis": 0.79,
 "regulaer": 0.99
 }
@@ -5555,6 +7535,11 @@
 "datum": "2026-11-28",
 "preis": 0.79,
 "regulaer": 0.99
+},
+{
+"datum": "2026-11-30",
+"preis": 0.79,
+"regulaer": 0.99
 }
 ],
 "kaufland|20830223": [
@@ -5562,11 +7547,21 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 1.99
 }
 ],
 "kaufland|20832103": [
 {
 "datum": "2026-11-28",
+"preis": 0.69,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 0.69,
 "regulaer": null
 }
@@ -5611,6 +7606,11 @@
 "datum": "2026-11-28",
 "preis": 1.29,
 "regulaer": 1.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.29,
+"regulaer": 1.49
 }
 ],
 "kaufland|20839018": [
@@ -5623,6 +7623,11 @@
 "kaufland|20841247": [
 {
 "datum": "2026-11-28",
+"preis": 1.29,
+"regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
 "preis": 1.29,
 "regulaer": 1.99
 }
@@ -5651,6 +7656,11 @@
 "kaufland|20843002": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -5765,6 +7775,11 @@
 "datum": "2026-11-28",
 "preis": 8.99,
 "regulaer": 13.49
+},
+{
+"datum": "2026-11-30",
+"preis": 8.99,
+"regulaer": 13.49
 }
 ],
 "kaufland|20870724": [
@@ -5777,6 +7792,11 @@
 "kaufland|20871216": [
 {
 "datum": "2026-11-28",
+"preis": 8.99,
+"regulaer": 9.99
+},
+{
+"datum": "2026-11-30",
 "preis": 8.99,
 "regulaer": 9.99
 }
@@ -5793,6 +7813,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": 12.99
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": 12.99
 }
 ],
 "kaufland|20872548": [
@@ -5800,11 +7825,21 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": null
 }
 ],
 "kaufland|20872549": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": 12.99
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": 12.99
 }
@@ -5821,6 +7856,11 @@
 "datum": "2026-11-28",
 "preis": 1.69,
 "regulaer": 1.99
+},
+{
+"datum": "2026-11-30",
+"preis": 1.69,
+"regulaer": 1.99
 }
 ],
 "kaufland|20873710": [
@@ -5828,11 +7868,21 @@
 "datum": "2026-11-28",
 "preis": 1.11,
 "regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
+"preis": 1.11,
+"regulaer": 2.29
 }
 ],
 "kaufland|20874928": [
 {
 "datum": "2026-11-28",
+"preis": 3.29,
+"regulaer": 4.45
+},
+{
+"datum": "2026-11-30",
 "preis": 3.29,
 "regulaer": 4.45
 }
@@ -5847,6 +7897,11 @@
 "kaufland|20876220": [
 {
 "datum": "2026-11-28",
+"preis": 34.98,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 34.98,
 "regulaer": null
 }
@@ -5912,6 +7967,11 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": null
 }
 ],
 "kaufland|20887231": [
@@ -5926,11 +7986,21 @@
 "datum": "2026-11-28",
 "preis": 29.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 29.99,
+"regulaer": null
 }
 ],
 "kaufland|20897395": [
 {
 "datum": "2026-11-28",
+"preis": 12.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 12.99,
 "regulaer": null
 }
@@ -5968,11 +8038,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "kaufland|20899686": [
 {
 "datum": "2026-11-28",
+"preis": 1.29,
+"regulaer": 1.55
+},
+{
+"datum": "2026-11-30",
 "preis": 1.29,
 "regulaer": 1.55
 }
@@ -5982,11 +8062,21 @@
 "datum": "2026-11-28",
 "preis": 0.79,
 "regulaer": 1.39
+},
+{
+"datum": "2026-11-30",
+"preis": 0.79,
+"regulaer": 1.39
 }
 ],
 "kaufland|20900910": [
 {
 "datum": "2026-11-28",
+"preis": 59.99,
+"regulaer": 79.99
+},
+{
+"datum": "2026-11-30",
 "preis": 59.99,
 "regulaer": 79.99
 }
@@ -6003,6 +8093,11 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": 4.45
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": 4.45
 }
 ],
 "kaufland|20905860": [
@@ -6015,6 +8110,11 @@
 "kaufland|20907258": [
 {
 "datum": "2026-11-28",
+"preis": 3.49,
+"regulaer": 4.29
+},
+{
+"datum": "2026-11-30",
 "preis": 3.49,
 "regulaer": 4.29
 }
@@ -6038,11 +8138,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": 25.99
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": 25.99
 }
 ],
 "kaufland|20912585": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": 28.79
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": 28.79
 }
@@ -6099,6 +8209,11 @@
 "kaufland|20916719": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": null
 }
@@ -6164,6 +8279,11 @@
 "datum": "2026-11-28",
 "preis": 2.49,
 "regulaer": 2.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.49,
+"regulaer": 2.99
 }
 ],
 "kaufland|20922554": [
@@ -6185,11 +8305,21 @@
 "datum": "2026-11-28",
 "preis": 1.49,
 "regulaer": 1.95
+},
+{
+"datum": "2026-11-30",
+"preis": 1.49,
+"regulaer": 1.95
 }
 ],
 "kaufland|20923565": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -6199,11 +8329,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "kaufland|20924899": [
 {
 "datum": "2026-11-28",
+"preis": 3.49,
+"regulaer": 4.99
+},
+{
+"datum": "2026-11-30",
 "preis": 3.49,
 "regulaer": 4.99
 }
@@ -6220,11 +8360,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": 10.99
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": 10.99
 }
 ],
 "kaufland|20927184": [
 {
 "datum": "2026-11-28",
+"preis": 24.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 24.99,
 "regulaer": null
 }
@@ -6234,11 +8384,21 @@
 "datum": "2026-11-28",
 "preis": 34.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 34.99,
+"regulaer": null
 }
 ],
 "kaufland|20927192": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": null
 }
@@ -6248,11 +8408,21 @@
 "datum": "2026-11-28",
 "preis": 11.0,
 "regulaer": 13.98
+},
+{
+"datum": "2026-11-30",
+"preis": 11.0,
+"regulaer": 13.98
 }
 ],
 "kaufland|20930034": [
 {
 "datum": "2026-11-28",
+"preis": 39.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 39.99,
 "regulaer": null
 }
@@ -6262,6 +8432,11 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "kaufland|20930616": [
@@ -6269,11 +8444,21 @@
 "datum": "2026-11-28",
 "preis": 2.69,
 "regulaer": 4.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.69,
+"regulaer": 4.49
 }
 ],
 "kaufland|20930636": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.29
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.29
 }
@@ -6290,6 +8475,11 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "kaufland|20930944": [
@@ -6297,11 +8487,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "kaufland|20931916": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": 4.79
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": 4.79
 }
@@ -6330,6 +8530,11 @@
 "kaufland|20933908": [
 {
 "datum": "2026-11-28",
+"preis": 8.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 8.99,
 "regulaer": null
 }
@@ -6374,6 +8579,11 @@
 "datum": "2026-11-28",
 "preis": 1.39,
 "regulaer": 1.75
+},
+{
+"datum": "2026-11-30",
+"preis": 1.39,
+"regulaer": 1.75
 }
 ],
 "kaufland|20936809": [
@@ -6395,6 +8605,11 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "kaufland|20937533": [
@@ -6402,11 +8617,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "kaufland|20937534": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": null
 }
@@ -6500,11 +8725,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "kaufland|20938543": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": null
 }
@@ -6514,11 +8749,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "kaufland|20938555": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": null
 }
@@ -6528,6 +8773,11 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": null
 }
 ],
 "kaufland|20938557": [
@@ -6535,11 +8785,21 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": null
 }
 ],
 "kaufland|20938560": [
 {
 "datum": "2026-11-28",
+"preis": 2.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 2.99,
 "regulaer": null
 }
@@ -6554,6 +8814,11 @@
 "kaufland|20940793": [
 {
 "datum": "2026-11-28",
+"preis": 14.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 14.99,
 "regulaer": null
 }
@@ -6577,6 +8842,11 @@
 "datum": "2026-11-28",
 "preis": 29.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 29.99,
+"regulaer": null
 }
 ],
 "kaufland|20942287": [
@@ -6589,6 +8859,11 @@
 "kaufland|20943004": [
 {
 "datum": "2026-11-28",
+"preis": 2.19,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 2.19,
 "regulaer": null
 }
@@ -6605,11 +8880,21 @@
 "datum": "2026-11-28",
 "preis": 1.69,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 1.69,
+"regulaer": null
 }
 ],
 "kaufland|20944026": [
 {
 "datum": "2026-11-28",
+"preis": 34.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 34.99,
 "regulaer": null
 }
@@ -6654,11 +8939,21 @@
 "datum": "2026-11-28",
 "preis": 3.49,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 3.49,
+"regulaer": null
 }
 ],
 "kaufland|20949207": [
 {
 "datum": "2026-11-28",
+"preis": 0.69,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 0.69,
 "regulaer": null
 }
@@ -6668,11 +8963,21 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": null
 }
 ],
 "kaufland|20949886": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": null
 }
@@ -6708,6 +9013,11 @@
 "kaufland|20955080": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.95
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.95
 }
@@ -6759,11 +9069,21 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": null
 }
 ],
 "kaufland|20959642": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": null
 }
@@ -6773,11 +9093,21 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": null
 }
 ],
 "kaufland|20961800": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": null
 }
@@ -6787,11 +9117,21 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": null
 }
 ],
 "kaufland|20961802": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": null
 }
@@ -6801,11 +9141,21 @@
 "datum": "2026-11-28",
 "preis": 0.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 0.99,
+"regulaer": null
 }
 ],
 "kaufland|20961806": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -6815,6 +9165,11 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "kaufland|20961809": [
@@ -6822,11 +9177,21 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "kaufland|20961810": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -6906,11 +9271,21 @@
 "datum": "2026-11-28",
 "preis": 34.99,
 "regulaer": 39.99
+},
+{
+"datum": "2026-11-30",
+"preis": 34.99,
+"regulaer": 39.99
 }
 ],
 "kaufland|20964480": [
 {
 "datum": "2026-11-28",
+"preis": 34.99,
+"regulaer": 39.99
+},
+{
+"datum": "2026-11-30",
 "preis": 34.99,
 "regulaer": 39.99
 }
@@ -6920,11 +9295,21 @@
 "datum": "2026-11-28",
 "preis": 8.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 8.99,
+"regulaer": null
 }
 ],
 "kaufland|20964921": [
 {
 "datum": "2026-11-28",
+"preis": 34.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 34.99,
 "regulaer": null
 }
@@ -6939,6 +9324,11 @@
 "kaufland|20965940": [
 {
 "datum": "2026-11-28",
+"preis": 2.19,
+"regulaer": 2.59
+},
+{
+"datum": "2026-11-30",
 "preis": 2.19,
 "regulaer": 2.59
 }
@@ -6969,6 +9359,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "kaufland|20967496": [
@@ -6997,11 +9392,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": 7.99
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": 7.99
 }
 ],
 "kaufland|20967842": [
 {
 "datum": "2026-11-28",
+"preis": 6.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 6.99,
 "regulaer": null
 }
@@ -7011,6 +9416,11 @@
 "datum": "2026-11-28",
 "preis": 6.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 6.99,
+"regulaer": null
 }
 ],
 "kaufland|20967864": [
@@ -7018,11 +9428,21 @@
 "datum": "2026-11-28",
 "preis": 6.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 6.99,
+"regulaer": null
 }
 ],
 "kaufland|20968411": [
 {
 "datum": "2026-11-28",
+"preis": 1.89,
+"regulaer": 2.59
+},
+{
+"datum": "2026-11-30",
 "preis": 1.89,
 "regulaer": 2.59
 }
@@ -7228,11 +9648,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "kaufland|20973246": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -7242,11 +9672,21 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": null
 }
 ],
 "kaufland|20973251": [
 {
 "datum": "2026-11-28",
+"preis": 2.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 2.99,
 "regulaer": null
 }
@@ -7256,11 +9696,21 @@
 "datum": "2026-11-28",
 "preis": 2.69,
 "regulaer": 3.49
+},
+{
+"datum": "2026-11-30",
+"preis": 2.69,
+"regulaer": 3.49
 }
 ],
 "kaufland|20973462": [
 {
 "datum": "2026-11-28",
+"preis": 2.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 2.99,
 "regulaer": null
 }
@@ -7375,11 +9825,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "kaufland|20977692": [
 {
 "datum": "2026-11-28",
+"preis": 39.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 39.99,
 "regulaer": null
 }
@@ -7403,11 +9863,21 @@
 "datum": "2026-11-28",
 "preis": 1.99,
 "regulaer": 2.49
+},
+{
+"datum": "2026-11-30",
+"preis": 1.99,
+"regulaer": 2.49
 }
 ],
 "kaufland|20980161": [
 {
 "datum": "2026-11-28",
+"preis": 1.29,
+"regulaer": 1.49
+},
+{
+"datum": "2026-11-30",
 "preis": 1.29,
 "regulaer": 1.49
 }
@@ -7422,6 +9892,11 @@
 "kaufland|20981613": [
 {
 "datum": "2026-11-28",
+"preis": 17.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 17.99,
 "regulaer": null
 }
@@ -7445,6 +9920,11 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "kaufland|20982986": [
@@ -7459,11 +9939,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "kaufland|20983140": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -7487,11 +9977,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": 7.99
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": 7.99
 }
 ],
 "kaufland|20986275": [
 {
 "datum": "2026-11-28",
+"preis": 1.99,
+"regulaer": 2.79
+},
+{
+"datum": "2026-11-30",
 "preis": 1.99,
 "regulaer": 2.79
 }
@@ -7508,11 +10008,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": 3.99
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": 3.99
 }
 ],
 "kaufland|20989683": [
 {
 "datum": "2026-11-28",
+"preis": 0.99,
+"regulaer": 1.29
+},
+{
+"datum": "2026-11-30",
 "preis": 0.99,
 "regulaer": 1.29
 }
@@ -7536,11 +10046,21 @@
 "datum": "2026-11-28",
 "preis": 0.79,
 "regulaer": 1.09
+},
+{
+"datum": "2026-11-30",
+"preis": 0.79,
+"regulaer": 1.09
 }
 ],
 "kaufland|20996307": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": null
 }
@@ -7550,11 +10070,21 @@
 "datum": "2026-11-28",
 "preis": 23.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 23.99,
+"regulaer": null
 }
 ],
 "kaufland|20996334": [
 {
 "datum": "2026-11-28",
+"preis": 34.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 34.99,
 "regulaer": null
 }
@@ -7564,11 +10094,21 @@
 "datum": "2026-11-28",
 "preis": 42.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 42.99,
+"regulaer": null
 }
 ],
 "kaufland|20996339": [
 {
 "datum": "2026-11-28",
+"preis": 47.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 47.99,
 "regulaer": null
 }
@@ -7583,6 +10123,11 @@
 "kaufland|21004336": [
 {
 "datum": "2026-11-28",
+"preis": 10.99,
+"regulaer": 15.99
+},
+{
+"datum": "2026-11-30",
 "preis": 10.99,
 "regulaer": 15.99
 }
@@ -7606,6 +10151,11 @@
 "datum": "2026-11-28",
 "preis": 8.88,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 8.88,
+"regulaer": null
 }
 ],
 "lidl|100001180": [
@@ -7620,11 +10170,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100061712": [
 {
 "datum": "2026-11-28",
+"preis": 27.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 27.99,
 "regulaer": null
 }
@@ -7634,11 +10194,21 @@
 "datum": "2026-11-28",
 "preis": 139.0,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 139.0,
+"regulaer": null
 }
 ],
 "lidl|100061717": [
 {
 "datum": "2026-11-28",
+"preis": 149.0,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 149.0,
 "regulaer": null
 }
@@ -7648,11 +10218,21 @@
 "datum": "2026-11-28",
 "preis": 29.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 29.99,
+"regulaer": null
 }
 ],
 "lidl|100157881": [
 {
 "datum": "2026-11-28",
+"preis": 179.0,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 179.0,
 "regulaer": null
 }
@@ -7662,11 +10242,21 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": null
 }
 ],
 "lidl|100161881": [
 {
 "datum": "2026-11-28",
+"preis": 179.0,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 179.0,
 "regulaer": null
 }
@@ -7676,11 +10266,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100180819": [
 {
 "datum": "2026-11-28",
+"preis": 8.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 8.99,
 "regulaer": null
 }
@@ -7695,6 +10295,11 @@
 "lidl|100182986": [
 {
 "datum": "2026-11-28",
+"preis": 109.0,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 109.0,
 "regulaer": null
 }
@@ -7718,6 +10323,11 @@
 "datum": "2026-11-28",
 "preis": 11.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 11.99,
+"regulaer": null
 }
 ],
 "lidl|100214229": [
@@ -7739,11 +10349,21 @@
 "datum": "2026-11-28",
 "preis": 17.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 17.99,
+"regulaer": null
 }
 ],
 "lidl|100225811": [
 {
 "datum": "2026-11-28",
+"preis": 159.0,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 159.0,
 "regulaer": null
 }
@@ -7760,6 +10380,11 @@
 "datum": "2026-11-28",
 "preis": 209.0,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 209.0,
+"regulaer": null
 }
 ],
 "lidl|100237980": [
@@ -7774,11 +10399,21 @@
 "datum": "2026-11-28",
 "preis": 21.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 21.99,
+"regulaer": null
 }
 ],
 "lidl|100258425": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": null
 }
@@ -7788,11 +10423,21 @@
 "datum": "2026-11-28",
 "preis": 36.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 36.99,
+"regulaer": null
 }
 ],
 "lidl|100259398": [
 {
 "datum": "2026-11-28",
+"preis": 26.9,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 26.9,
 "regulaer": null
 }
@@ -7802,6 +10447,11 @@
 "datum": "2026-11-28",
 "preis": 15.49,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 15.49,
+"regulaer": null
 }
 ],
 "lidl|100262701": [
@@ -7809,11 +10459,21 @@
 "datum": "2026-11-28",
 "preis": 11.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 11.99,
+"regulaer": null
 }
 ],
 "lidl|100262746": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -7835,6 +10495,11 @@
 "lidl|100273512": [
 {
 "datum": "2026-11-28",
+"preis": 14.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 14.99,
 "regulaer": null
 }
@@ -7865,6 +10530,11 @@
 "datum": "2026-11-28",
 "preis": 55.0,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 55.0,
+"regulaer": null
 }
 ],
 "lidl|100303320": [
@@ -7893,11 +10563,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100312887": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": null
 }
@@ -7907,11 +10587,21 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": null
 }
 ],
 "lidl|100313040": [
 {
 "datum": "2026-11-28",
+"preis": 11.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 11.99,
 "regulaer": null
 }
@@ -7935,6 +10625,11 @@
 "datum": "2026-11-28",
 "preis": 3.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 3.99,
+"regulaer": null
 }
 ],
 "lidl|100322767": [
@@ -7942,11 +10637,21 @@
 "datum": "2026-11-28",
 "preis": 36.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 36.99,
+"regulaer": null
 }
 ],
 "lidl|100325238": [
 {
 "datum": "2026-11-28",
+"preis": 34.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 34.99,
 "regulaer": null
 }
@@ -7970,6 +10675,11 @@
 "datum": "2026-11-28",
 "preis": 39.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 39.99,
+"regulaer": null
 }
 ],
 "lidl|100333714": [
@@ -7984,6 +10694,11 @@
 "datum": "2026-11-28",
 "preis": 69.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 69.99,
+"regulaer": null
 }
 ],
 "lidl|100342485": [
@@ -7996,6 +10711,11 @@
 "lidl|100344701": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -8019,6 +10739,11 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "lidl|100352066": [
@@ -8033,6 +10758,11 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "lidl|100355686": [
@@ -8045,6 +10775,11 @@
 "lidl|100356627": [
 {
 "datum": "2026-11-28",
+"preis": 34.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 34.99,
 "regulaer": null
 }
@@ -8068,6 +10803,11 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "lidl|100365582": [
@@ -8075,11 +10815,21 @@
 "datum": "2026-11-28",
 "preis": 5.59,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 5.59,
+"regulaer": null
 }
 ],
 "lidl|100365736": [
 {
 "datum": "2026-11-28",
+"preis": 44.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 44.99,
 "regulaer": null
 }
@@ -8131,6 +10881,11 @@
 "datum": "2026-11-28",
 "preis": 29.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 29.99,
+"regulaer": null
 }
 ],
 "lidl|100370390": [
@@ -8152,6 +10907,11 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": null
 }
 ],
 "lidl|100372208": [
@@ -8164,6 +10924,11 @@
 "lidl|100372957": [
 {
 "datum": "2026-11-28",
+"preis": 69.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 69.99,
 "regulaer": null
 }
@@ -8201,6 +10966,11 @@
 "datum": "2026-11-28",
 "preis": 8.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 8.99,
+"regulaer": null
 }
 ],
 "lidl|100377873": [
@@ -8208,11 +10978,21 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": null
 }
 ],
 "lidl|100379377": [
 {
 "datum": "2026-11-28",
+"preis": 6.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 6.99,
 "regulaer": null
 }
@@ -8248,6 +11028,11 @@
 "lidl|100382068": [
 {
 "datum": "2026-11-28",
+"preis": 11.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 11.99,
 "regulaer": null
 }
@@ -8320,6 +11105,11 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "lidl|100386724": [
@@ -8376,6 +11166,11 @@
 "datum": "2026-11-28",
 "preis": 37.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 37.99,
+"regulaer": null
 }
 ],
 "lidl|100392400": [
@@ -8383,11 +11178,21 @@
 "datum": "2026-11-28",
 "preis": 11.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 11.99,
+"regulaer": null
 }
 ],
 "lidl|100392429": [
 {
 "datum": "2026-11-28",
+"preis": 17.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 17.99,
 "regulaer": null
 }
@@ -8425,11 +11230,21 @@
 "datum": "2026-11-28",
 "preis": 49.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 49.99,
+"regulaer": null
 }
 ],
 "lidl|100395572": [
 {
 "datum": "2026-11-28",
+"preis": 59.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 59.99,
 "regulaer": null
 }
@@ -8439,11 +11254,21 @@
 "datum": "2026-11-28",
 "preis": 24.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 24.99,
+"regulaer": null
 }
 ],
 "lidl|100395908": [
 {
 "datum": "2026-11-28",
+"preis": 29.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 29.99,
 "regulaer": null
 }
@@ -8488,6 +11313,11 @@
 "datum": "2026-11-28",
 "preis": 24.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 24.99,
+"regulaer": null
 }
 ],
 "lidl|100396617": [
@@ -8500,6 +11330,11 @@
 "lidl|100396622": [
 {
 "datum": "2026-11-28",
+"preis": 39.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 39.99,
 "regulaer": null
 }
@@ -8558,11 +11393,21 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "lidl|100397807": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": null
 }
@@ -8572,11 +11417,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "lidl|100397863": [
 {
 "datum": "2026-11-28",
+"preis": 8.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 8.99,
 "regulaer": null
 }
@@ -8614,6 +11469,11 @@
 "datum": "2026-11-28",
 "preis": 89.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 89.99,
+"regulaer": null
 }
 ],
 "lidl|100398739": [
@@ -8628,6 +11488,11 @@
 "datum": "2026-11-28",
 "preis": 269.0,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 269.0,
+"regulaer": null
 }
 ],
 "lidl|100399444": [
@@ -8635,11 +11500,21 @@
 "datum": "2026-11-28",
 "preis": 184.0,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 184.0,
+"regulaer": null
 }
 ],
 "lidl|100399448": [
 {
 "datum": "2026-11-28",
+"preis": 29.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 29.99,
 "regulaer": null
 }
@@ -8663,11 +11538,21 @@
 "datum": "2026-11-28",
 "preis": 199.0,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 199.0,
+"regulaer": null
 }
 ],
 "lidl|100400997": [
 {
 "datum": "2026-11-28",
+"preis": 119.0,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 119.0,
 "regulaer": null
 }
@@ -8705,6 +11590,11 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "lidl|100405152": [
@@ -8717,6 +11607,11 @@
 "lidl|100405346": [
 {
 "datum": "2026-11-28",
+"preis": 59.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 59.99,
 "regulaer": null
 }
@@ -8738,6 +11633,11 @@
 "lidl|100405570": [
 {
 "datum": "2026-11-28",
+"preis": 89.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 89.99,
 "regulaer": null
 }
@@ -8782,6 +11682,11 @@
 "datum": "2026-11-28",
 "preis": 59.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 59.99,
+"regulaer": null
 }
 ],
 "lidl|100407305": [
@@ -8796,11 +11701,21 @@
 "datum": "2026-11-28",
 "preis": 29.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 29.99,
+"regulaer": null
 }
 ],
 "lidl|100407659": [
 {
 "datum": "2026-11-28",
+"preis": 24.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 24.99,
 "regulaer": null
 }
@@ -8817,11 +11732,21 @@
 "datum": "2026-11-28",
 "preis": 8.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 8.99,
+"regulaer": null
 }
 ],
 "lidl|100407917": [
 {
 "datum": "2026-11-28",
+"preis": 39.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 39.99,
 "regulaer": null
 }
@@ -8838,11 +11763,21 @@
 "datum": "2026-11-28",
 "preis": 6.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 6.99,
+"regulaer": null
 }
 ],
 "lidl|100408322": [
 {
 "datum": "2026-11-28",
+"preis": 34.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 34.99,
 "regulaer": null
 }
@@ -8880,6 +11815,11 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": null
 }
 ],
 "lidl|100409112": [
@@ -8887,11 +11827,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "lidl|100409194": [
 {
 "datum": "2026-11-28",
+"preis": 8.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 8.99,
 "regulaer": null
 }
@@ -8908,11 +11858,21 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "lidl|100409304": [
 {
 "datum": "2026-11-28",
+"preis": 59.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 59.99,
 "regulaer": null
 }
@@ -8922,11 +11882,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100409381": [
 {
 "datum": "2026-11-28",
+"preis": 39.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 39.99,
 "regulaer": null
 }
@@ -8936,11 +11906,21 @@
 "datum": "2026-11-28",
 "preis": 24.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 24.99,
+"regulaer": null
 }
 ],
 "lidl|100409471": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": null
 }
@@ -8950,11 +11930,21 @@
 "datum": "2026-11-28",
 "preis": 6.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 6.99,
+"regulaer": null
 }
 ],
 "lidl|100409575": [
 {
 "datum": "2026-11-28",
+"preis": 29.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 29.99,
 "regulaer": null
 }
@@ -8964,11 +11954,21 @@
 "datum": "2026-11-28",
 "preis": 29.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 29.99,
+"regulaer": null
 }
 ],
 "lidl|100409641": [
 {
 "datum": "2026-11-28",
+"preis": 49.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 49.99,
 "regulaer": null
 }
@@ -8978,11 +11978,21 @@
 "datum": "2026-11-28",
 "preis": 29.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 29.99,
+"regulaer": null
 }
 ],
 "lidl|100409824": [
 {
 "datum": "2026-11-28",
+"preis": 14.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 14.99,
 "regulaer": null
 }
@@ -8992,11 +12002,21 @@
 "datum": "2026-11-28",
 "preis": 24.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 24.99,
+"regulaer": null
 }
 ],
 "lidl|100409843": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -9006,11 +12026,21 @@
 "datum": "2026-11-28",
 "preis": 79.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 79.99,
+"regulaer": null
 }
 ],
 "lidl|100409856": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": null
 }
@@ -9020,11 +12050,21 @@
 "datum": "2026-11-28",
 "preis": 34.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 34.99,
+"regulaer": null
 }
 ],
 "lidl|100409975": [
 {
 "datum": "2026-11-28",
+"preis": 29.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 29.99,
 "regulaer": null
 }
@@ -9034,11 +12074,21 @@
 "datum": "2026-11-28",
 "preis": 26.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 26.99,
+"regulaer": null
 }
 ],
 "lidl|100410077": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": null
 }
@@ -9048,11 +12098,21 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": null
 }
 ],
 "lidl|100410116": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": null
 }
@@ -9062,11 +12122,21 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": null
 }
 ],
 "lidl|100410197": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -9076,6 +12146,11 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "lidl|100410809": [
@@ -9083,11 +12158,21 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "lidl|100410828": [
 {
 "datum": "2026-11-28",
+"preis": 79.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 79.99,
 "regulaer": null
 }
@@ -9104,11 +12189,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "lidl|100411218": [
 {
 "datum": "2026-11-28",
+"preis": 14.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 14.99,
 "regulaer": null
 }
@@ -9125,11 +12220,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "lidl|100411414": [
 {
 "datum": "2026-11-28",
+"preis": 233.0,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 233.0,
 "regulaer": null
 }
@@ -9146,11 +12251,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100411535": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": null
 }
@@ -9160,11 +12275,21 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": null
 }
 ],
 "lidl|100411580": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": null
 }
@@ -9209,6 +12334,11 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": null
 }
 ],
 "lidl|100411767": [
@@ -9223,11 +12353,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100411803": [
 {
 "datum": "2026-11-28",
+"preis": 12.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 12.99,
 "regulaer": null
 }
@@ -9237,11 +12377,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100411828": [
 {
 "datum": "2026-11-28",
+"preis": 6.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 6.99,
 "regulaer": null
 }
@@ -9251,11 +12401,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "lidl|100411871": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": null
 }
@@ -9265,11 +12425,21 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": null
 }
 ],
 "lidl|100411936": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -9279,11 +12449,21 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "lidl|100411955": [
 {
 "datum": "2026-11-28",
+"preis": 14.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 14.99,
 "regulaer": null
 }
@@ -9293,6 +12473,11 @@
 "datum": "2026-11-28",
 "preis": 17.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 17.99,
+"regulaer": null
 }
 ],
 "lidl|100411976": [
@@ -9300,11 +12485,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100411993": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -9321,6 +12516,11 @@
 "datum": "2026-11-28",
 "preis": 99.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 99.99,
+"regulaer": null
 }
 ],
 "lidl|100412055": [
@@ -9335,11 +12535,21 @@
 "datum": "2026-11-28",
 "preis": 39.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 39.99,
+"regulaer": null
 }
 ],
 "lidl|100412072": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": null
 }
@@ -9349,11 +12559,21 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": null
 }
 ],
 "lidl|100412097": [
 {
 "datum": "2026-11-28",
+"preis": 39.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 39.99,
 "regulaer": null
 }
@@ -9363,11 +12583,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100412176": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -9391,6 +12621,11 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "lidl|100412252": [
@@ -9410,6 +12645,11 @@
 "lidl|100412262": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -9440,11 +12680,21 @@
 "datum": "2026-11-28",
 "preis": 39.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 39.99,
+"regulaer": null
 }
 ],
 "lidl|100412433": [
 {
 "datum": "2026-11-28",
+"preis": 29.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 29.99,
 "regulaer": null
 }
@@ -9454,11 +12704,21 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": null
 }
 ],
 "lidl|100412479": [
 {
 "datum": "2026-11-28",
+"preis": 12.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 12.99,
 "regulaer": null
 }
@@ -9489,6 +12749,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100412680": [
@@ -9503,11 +12768,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100412735": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -9524,11 +12799,21 @@
 "datum": "2026-11-28",
 "preis": 2.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 2.99,
+"regulaer": null
 }
 ],
 "lidl|100412780": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -9545,6 +12830,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100412811": [
@@ -9552,11 +12842,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100412852": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -9573,6 +12873,11 @@
 "datum": "2026-11-28",
 "preis": 8.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 8.99,
+"regulaer": null
 }
 ],
 "lidl|100412923": [
@@ -9580,11 +12885,21 @@
 "datum": "2026-11-28",
 "preis": 8.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 8.99,
+"regulaer": null
 }
 ],
 "lidl|100412936": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -9608,6 +12923,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100412972": [
@@ -9620,6 +12940,11 @@
 "lidl|100412974": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -9650,6 +12975,11 @@
 "datum": "2026-11-28",
 "preis": 6.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 6.99,
+"regulaer": null
 }
 ],
 "lidl|100413068": [
@@ -9664,11 +12994,21 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "lidl|100413113": [
 {
 "datum": "2026-11-28",
+"preis": 6.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 6.99,
 "regulaer": null
 }
@@ -9685,11 +13025,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "lidl|100413187": [
 {
 "datum": "2026-11-28",
+"preis": 14.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 14.99,
 "regulaer": null
 }
@@ -9699,11 +13049,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "lidl|100413192": [
 {
 "datum": "2026-11-28",
+"preis": 6.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 6.99,
 "regulaer": null
 }
@@ -9727,6 +13087,11 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "lidl|100413218": [
@@ -9741,6 +13106,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100413251": [
@@ -9748,11 +13118,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100413280": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": null
 }
@@ -9769,6 +13149,11 @@
 "datum": "2026-11-28",
 "preis": 4.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 4.99,
+"regulaer": null
 }
 ],
 "lidl|100413565": [
@@ -9781,6 +13166,11 @@
 "lidl|100413572": [
 {
 "datum": "2026-11-28",
+"preis": 7.49,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.49,
 "regulaer": null
 }
@@ -9811,6 +13201,11 @@
 "datum": "2026-11-28",
 "preis": 59.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 59.99,
+"regulaer": null
 }
 ],
 "lidl|100413759": [
@@ -9825,11 +13220,21 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100413771": [
 {
 "datum": "2026-11-28",
+"preis": 3.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 3.99,
 "regulaer": null
 }
@@ -9839,11 +13244,21 @@
 "datum": "2026-11-28",
 "preis": 5.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 5.99,
+"regulaer": null
 }
 ],
 "lidl|100413818": [
 {
 "datum": "2026-11-28",
+"preis": 17.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 17.99,
 "regulaer": null
 }
@@ -9853,11 +13268,21 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": null
 }
 ],
 "lidl|100413892": [
 {
 "datum": "2026-11-28",
+"preis": 9.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 9.99,
 "regulaer": null
 }
@@ -9867,11 +13292,21 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": null
 }
 ],
 "lidl|100413993": [
 {
 "datum": "2026-11-28",
+"preis": 12.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 12.99,
 "regulaer": null
 }
@@ -9881,11 +13316,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "lidl|100414006": [
 {
 "datum": "2026-11-28",
+"preis": 14.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 14.99,
 "regulaer": null
 }
@@ -9895,11 +13340,21 @@
 "datum": "2026-11-28",
 "preis": 6.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 6.99,
+"regulaer": null
 }
 ],
 "lidl|100414021": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -9909,11 +13364,21 @@
 "datum": "2026-11-28",
 "preis": 12.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 12.99,
+"regulaer": null
 }
 ],
 "lidl|100414095": [
 {
 "datum": "2026-11-28",
+"preis": 49.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 49.99,
 "regulaer": null
 }
@@ -9923,11 +13388,21 @@
 "datum": "2026-11-28",
 "preis": 59.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 59.99,
+"regulaer": null
 }
 ],
 "lidl|100414177": [
 {
 "datum": "2026-11-28",
+"preis": 7.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 7.99,
 "regulaer": null
 }
@@ -9937,6 +13412,11 @@
 "datum": "2026-11-28",
 "preis": 7.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 7.99,
+"regulaer": null
 }
 ],
 "lidl|100414183": [
@@ -9944,11 +13424,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "lidl|100414185": [
 {
 "datum": "2026-11-28",
+"preis": 16.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 16.99,
 "regulaer": null
 }
@@ -9993,6 +13483,11 @@
 "datum": "2026-11-28",
 "preis": 6.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 6.99,
+"regulaer": null
 }
 ],
 "lidl|100414381": [
@@ -10019,6 +13514,11 @@
 "lidl|100414429": [
 {
 "datum": "2026-11-28",
+"preis": 69.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 69.99,
 "regulaer": null
 }
@@ -10056,11 +13556,21 @@
 "datum": "2026-11-28",
 "preis": 14.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 14.99,
+"regulaer": null
 }
 ],
 "lidl|100414504": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": null
 }
@@ -10070,11 +13580,21 @@
 "datum": "2026-11-28",
 "preis": 19.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 19.99,
+"regulaer": null
 }
 ],
 "lidl|100414524": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": null
 }
@@ -10084,11 +13604,21 @@
 "datum": "2026-11-28",
 "preis": 29.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 29.99,
+"regulaer": null
 }
 ],
 "lidl|100414545": [
 {
 "datum": "2026-11-28",
+"preis": 14.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 14.99,
 "regulaer": null
 }
@@ -10105,6 +13635,11 @@
 "datum": "2026-11-28",
 "preis": 119.0,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 119.0,
+"regulaer": null
 }
 ],
 "lidl|100414552": [
@@ -10117,6 +13652,11 @@
 "lidl|100414564": [
 {
 "datum": "2026-11-28",
+"preis": 4.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 4.99,
 "regulaer": null
 }
@@ -10140,6 +13680,11 @@
 "datum": "2026-11-28",
 "preis": 9.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 9.99,
+"regulaer": null
 }
 ],
 "lidl|100414590": [
@@ -10147,11 +13692,21 @@
 "datum": "2026-11-28",
 "preis": 6.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 6.99,
+"regulaer": null
 }
 ],
 "lidl|100414607": [
 {
 "datum": "2026-11-28",
+"preis": 19.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 19.99,
 "regulaer": null
 }
@@ -10210,6 +13765,11 @@
 "datum": "2026-11-28",
 "preis": 199.0,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 199.0,
+"regulaer": null
 }
 ],
 "lidl|100415153": [
@@ -10222,6 +13782,11 @@
 "lidl|100415516": [
 {
 "datum": "2026-11-28",
+"preis": 21.99,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 21.99,
 "regulaer": null
 }
@@ -10245,6 +13810,11 @@
 "datum": "2026-11-28",
 "preis": 89.99,
 "regulaer": null
+},
+{
+"datum": "2026-11-30",
+"preis": 89.99,
+"regulaer": null
 }
 ],
 "lidl|100417015": [
@@ -10264,6 +13834,11 @@
 "lidl|800001590": [
 {
 "datum": "2026-11-28",
+"preis": 32.94,
+"regulaer": null
+},
+{
+"datum": "2026-11-30",
 "preis": 32.94,
 "regulaer": null
 }

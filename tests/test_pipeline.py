@@ -76,5 +76,51 @@ class Build(unittest.TestCase):
             self.assertEqual(len(h["aldi|butter"]), 2)
 
 
+class OpenPrices(unittest.TestCase):
+    def test_match_and_summarize(self):
+        from pipeline import openprices as op
+        prices = [
+            {"typ": "PRODUCT", "kategorie": None, "name": "Pesto alla Genovese", "marke": "Barilla",
+             "reduziert": False, "grundpreis": 10.0, "einheit": "kg", "laden": "REWE Markt", "datum": "2026-10-01"},
+            {"typ": "PRODUCT", "kategorie": None, "name": "Spaghetti n.5", "marke": "Barilla",
+             "reduziert": False, "grundpreis": 2.0, "einheit": "kg", "laden": "Edeka", "datum": "2026-10-01"},
+            {"typ": "CATEGORY", "kategorie": "en:tomatoes", "name": "", "marke": "",
+             "reduziert": False, "grundpreis": 2.5, "einheit": "kg", "laden": "Netto", "datum": "2026-10-01"},
+        ]
+        idx = op.Index(prices)
+        pesto = {"name": "BARILLA Pesto Genovese", "einheit": "kg", "kategorie": "Vorrat"}
+        self.assertEqual([h["name"] for h in idx.match(pesto)], ["Pesto alla Genovese"])
+        tom = {"name": "Span. Romatomaten", "einheit": "kg", "kategorie": "Obst & Gemüse"}
+        self.assertEqual(op.summarize(idx.match(tom), 3.0)["median"], 2.5)
+        self.assertEqual(op.summarize(idx.match(pesto), 9.0)["laeden"], ["Rewe"])
+        self.assertIsNone(op.summarize(idx.match(pesto), 40.0))
+        self.assertEqual(idx.match({"name": "Granatapfel", "einheit": "kg", "kategorie": "Obst & Gemüse"}), [])  # unplausibel → kein Vergleich
+
+
+class Newsletter(unittest.TestCase):
+    def test_generic_parser(self):
+        from pipeline.sources import newsletter as nl
+        html = (Path(__file__).parent / "fixtures" / "newsletter_beispiel.html").read_text(encoding="utf-8")
+        offers = nl.parse_blocks(nl.html_blocks(html), "Edeka", date(2026, 12, 6))
+        by = {o["name"]: o for o in offers}
+        self.assertEqual(sorted(by), ["Bananen", "JACOBS Krönung", "MEGGLE Butter"])
+        self.assertEqual(by["MEGGLE Butter"]["preis"], 1.99)
+        self.assertEqual(by["MEGGLE Butter"]["regulaer"], 2.49)
+        self.assertEqual(by["MEGGLE Butter"]["bild"], "https://cdn.example.de/img/butter.jpg?u=123")
+        self.assertEqual(by["JACOBS Krönung"]["regulaer"], 8.99)
+        self.assertEqual(by["Bananen"]["preis"], 1.11)
+        self.assertEqual(by["MEGGLE Butter"]["gueltig_von"], "2026-12-08")
+        self.assertEqual(by["MEGGLE Butter"]["gueltig_bis"], "2026-12-13")
+        self.assertIsNone(nl._markt("angebote@mail.rewe.de") and None)
+        self.assertEqual(nl._markt("news@newsletter.aldi-sued.de"), "Aldi")
+
+    def test_without_credentials_returns_nothing(self):
+        import os
+        from pipeline.sources import newsletter as nl
+        for k in ("MAIL_IMAP_HOST", "MAIL_USER", "MAIL_PASSWORD"):
+            os.environ.pop(k, None)
+        self.assertEqual(nl.fetch(), [])
+
+
 if __name__ == "__main__":
     unittest.main()

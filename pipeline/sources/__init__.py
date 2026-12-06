@@ -10,6 +10,6 @@
 
 Neue Quellen in SOURCES eintragen.
 """
-from . import csv_import, kaufland, lidl
+from . import csv_import, kaufland, lidl, newsletter
 
-SOURCES = [kaufland, lidl, csv_import]
+SOURCES = [kaufland, lidl, newsletter, csv_import]

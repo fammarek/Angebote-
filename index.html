@@ -65,6 +65,8 @@ h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
 .barlbl{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted)}
 .facts{font-size:.82rem;color:var(--muted);display:grid;grid-template-columns:1fr auto;gap:2px 10px}
 .facts span{white-space:nowrap}
+.facts b.cheaper{color:var(--good)}
+.facts b.pricier{color:var(--bad)}
 .facts b{color:var(--text);font-weight:500;text-align:right}
 .empty{color:var(--muted);padding:30px 0;text-align:center}
 footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:.82rem}
@@ -85,6 +87,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
     <option value="ok">🟡 Nur normale Angebote</option>
     <option value="bad">🔴 Nur keine Schnäppchen</option>
     <option value="neu">⚪ Nur ohne Vergleichspreis</option>
+    <option value="op">🔎 Nur mit Open-Prices-Vergleich</option>
   </select>
   <select id="cat"><option value="">Alle Kategorien</option></select>
   <label class="toggle"><input type="checkbox" id="nonfood"> Non-Food zeigen</label>
@@ -108,6 +111,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 </main>
 
 <footer>
+  Vergleichspreise „Anderswo gemeldet“: <a href="https://prices.openfoodfacts.org">Open Prices</a> (Open Food Facts, Lizenz ODbL), in Deutschland gemeldete Preise der letzten 12 Monate, umgerechnet auf kg/l/Stück. Antippen bzw. Maus darüber zeigt das verglichene Produkt.<br>
   Üblicher Preis = Normalpreis laut Prospekt, sonst der höchste bisher gesehene Normalpreis. Spanne = Tiefst- bis Höchstpreis der letzten 90 Tage aus der eigenen Preisgeschichte, die jede Woche wächst.
   Metro: Großhandel, nur mit Kundenkarte, Preise hier brutto.
 </footer>
@@ -142,6 +146,7 @@ function card(o){
     <div class="facts">
       <span>Üblicher Preis</span><b>${eur(o.normal)}</b>
       <span>Bisher gesehen</span><b>${o.beobachtungen?o.beobachtungen+"× in 90 Tagen":"erstes Mal"}</b>
+      ${o.vergleich?`<span>Anderswo gemeldet</span><b class="${o.grundpreis<o.vergleich.median?"cheaper":"pricier"}" title="Open Prices: ${o.vergleich.anzahl} Meldung(en), z. B. ${(o.vergleich.beispiel||"lose Ware").replace(/"/g,"")}${o.vergleich.laeden.length?" · "+o.vergleich.laeden.join(", "):""}">Ø ${eur(o.vergleich.median)}/${u} (${o.vergleich.anzahl}×)</b>`:""}
       <span>Einschätzung</span><b>${o.grund}</b>
     </div></div>`;
 }
@@ -156,7 +161,7 @@ function render(){
     saving:(a,b)=>(b.ersparnis||0)-(a.ersparnis||0),
     unit:(a,b)=>(a.grundpreis??1e9)-(b.grundpreis??1e9),
     name:(a,b)=>a.name.localeCompare(b.name,"de")}[sort];
-  const items=DATA.filter(o=>active.has(o.markt)&&(cat?o.kategorie===cat:(nf||o.kategorie!=="Non-Food"))&&(!r||o.rating===r)&&(!q||o.name.toLowerCase().includes(q)||o.kategorie.toLowerCase().includes(q)));
+  const items=DATA.filter(o=>active.has(o.markt)&&(cat?o.kategorie===cat:(nf||o.kategorie!=="Non-Food"))&&(!r||(r==="op"?!!o.vergleich:o.rating===r))&&(!q||o.name.toLowerCase().includes(q)||o.kategorie.toLowerCase().includes(q)));
   let html="";
   for(const c of CATS){
     const g=items.filter(o=>o.kategorie===c).sort(cmp);

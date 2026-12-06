@@ -10,6 +10,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
+from . import openprices
 from .categories import ORDER, categorize
 from .sources import SOURCES
 from .units import parse_quantity
@@ -18,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 HISTORY_FILE = DATA / "history.json"
 OUT_FILE = DATA / "offers.json"
+OPENPRICES_FILE = DATA / "openprices.json"
 PLZ = "70734"
 MAERKTE = ["Aldi", "Lidl", "Kaufland", "Rewe", "Edeka", "Metro", "DM"]
 WINDOW_DAYS = 90
@@ -73,7 +75,38 @@ def evaluate(offer, prior):
             "rating": rating, "grund": reason, "beobachtungen": len(prior_prices)}
 
 
-def build(run_date, sources=None, history_file=HISTORY_FILE, out_file=OUT_FILE):
+def load_openprices(run_date, path=OPENPRICES_FILE, refresh=True):
+    """Open-Prices-Daten holen (einmal pro Lauf) und zwischenspeichern; bei Fehler Cache nutzen."""
+    if refresh:
+        try:
+            prices = openprices.fetch_prices(run_date)
+            path.write_text(json.dumps(prices, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            print(f"openprices: {len(prices)} Preise")
+            return prices
+        except Exception as e:
+            print(f"WARNUNG openprices: {e} – nutze Zwischenspeicher", file=sys.stderr)
+    return load_json(path, [])
+
+
+def apply_openprices(offer, index):
+    """Vergleich mit Open Prices anhängen; hilft bei Angeboten ohne Normalpreis/Geschichte."""
+    if offer["kategorie"] == "Non-Food" or not offer["grundpreis"]:
+        return
+    v = openprices.summarize(index.match(offer), offer["grundpreis"])
+    if not v:
+        return
+    offer["vergleich"] = v
+    if offer["rating"] == "neu":
+        diff = offer["grundpreis"] / v["median"] - 1
+        if diff <= -0.10:
+            offer["rating"], offer["grund"] = "ok", f"{round(-diff * 100)} % günstiger als anderswo gemeldet"
+        elif diff > 0.05:
+            offer["rating"], offer["grund"] = "bad", f"{round(diff * 100)} % teurer als anderswo gemeldet"
+        else:
+            offer["grund"] = "etwa so teuer wie anderswo gemeldet"
+
+
+def build(run_date, sources=None, history_file=HISTORY_FILE, out_file=OUT_FILE, prices=None):
     raw = []
     for src in (SOURCES if sources is None else sources):
         try:
@@ -120,6 +153,11 @@ def build(run_date, sources=None, history_file=HISTORY_FILE, out_file=OUT_FILE):
         entries.append({"datum": today, "preis": o["preis"], "regulaer": o.get("regulaer")})
         history[key] = entries[-200:]
 
+    if prices:
+        index = openprices.Index(prices)
+        for offer in offers:
+            apply_openprices(offer, index)
+
     offers.sort(key=lambda x: (ORDER.index(x["kategorie"]), x["markt"], x["name"]))
     out_file.parent.mkdir(parents=True, exist_ok=True)
     out_file.write_text(json.dumps({"stand": today, "plz": PLZ, "maerkte": MAERKTE,
@@ -134,8 +172,10 @@ def build(run_date, sources=None, history_file=HISTORY_FILE, out_file=OUT_FILE):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--datum", help="Stichtag (Standard: heute)")
+    ap.add_argument("--ohne-openprices", action="store_true", help="Open Prices nicht neu laden (Zwischenspeicher nutzen)")
     args = ap.parse_args()
-    build(date.fromisoformat(args.datum) if args.datum else date.today())
+    ap_date = date.fromisoformat(args.datum) if args.datum else date.today()
+    build(ap_date, prices=load_openprices(ap_date, refresh=not args.ohne_openprices))
 
 
 if __name__ == "__main__":

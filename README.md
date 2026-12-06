@@ -20,8 +20,28 @@ nach Kategorie sortiert und bewertet: Ist der Preis wirklich gut?
 |---|---|---|
 | Kaufland | ✅ vollständig | Öffentliche Angebotsseite, gefiltert auf Filiale Fellbach (DE4510). Mit Normalpreis, Grundpreis und Kategorie. |
 | Lidl | ⚠️ teilweise | Offizieller Prospekt-Server. Strukturiert nur Non-Food, Wein und Spirituosen, keine frischen Lebensmittel. |
-| Aldi Süd, Rewe, Edeka, Metro | ❌ blockiert | Die Webseiten sperren automatische Abrufe mit einem Bot-Schutz. Wird nicht umgangen. |
-| DM | ❌ offen | Kein wöchentlicher Prospekt mit strukturierten Daten gefunden. |
+| Aldi Süd, Rewe, Edeka, Metro, DM, Lidl-Lebensmittel | 📧 über Newsletter | Die Webseiten sperren automatische Abrufe. Stattdessen werden die Angebots-Newsletter aus einem eigenen Postfach gelesen (siehe unten). |
+
+Zusätzlich **Open Prices** (prices.openfoodfacts.org, ODbL): in Deutschland gemeldete Preise der letzten
+12 Monate als zweiter Vergleichswert („Anderswo gemeldet“). Bei Angeboten ohne Normalpreis entscheidet
+dieser Vergleich die Bewertung.
+
+## Newsletter-Postfach einrichten
+
+1. Ein eigenes Postfach nur für Newsletter anlegen, z. B. ein neues Gmail-Konto.
+2. Bei Gmail: Bestätigung in zwei Schritten einschalten, dann unter
+   Google-Konto → Sicherheit → **App-Passwörter** ein Passwort für „Mail“ erzeugen.
+3. Mit dieser Adresse die Angebots-Newsletter abonnieren und, wo möglich, den Markt in
+   Fellbach/70734 als Lieblingsmarkt wählen: Aldi Süd, Lidl, Rewe, Edeka, Metro, dm.
+4. Im GitHub-Repository unter **Settings → Secrets and variables → Actions → New repository secret**
+   drei Secrets anlegen:
+   - `MAIL_IMAP_HOST` = `imap.gmail.com`
+   - `MAIL_USER` = die Adresse des Postfachs
+   - `MAIL_PASSWORD` = das App-Passwort
+
+Der wöchentliche Lauf liest die Mails der letzten 8 Tage, pro Händler den neuesten Newsletter.
+Eine bereinigte Fassung (nur Textblöcke, ohne Links und Adressen) wird 14 Tage lang als
+Download „newsletter-debug“ am Lauf gespeichert, um den Leser pro Händler zu verbessern.
 
 Hinweis zu Kaufland: Der „alte Preis“ ist teils der niedrigste Preis der letzten 30 Tage (gesetzliche Angabe), teils der vorherige Preis.
 

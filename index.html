@@ -102,10 +102,10 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 
 <main>
   <div class="legend">
-    <span>🟢 <b>Top-Preis</b>: auf/unter dem Tiefstpreis der letzten 90 Tage</span>
+    <span>🟢 <b>Top-Preis</b>: echter Rabatt und auf/unter dem Tiefstpreis der letzten 90 Tage</span>
     <span>🟡 <b>Normales Angebot</b>: günstiger als üblich, aber nicht der beste Preis</span>
     <span>🔴 <b>Kein Schnäppchen</b>: unter 8 % Ersparnis oder teurer als sonst im Angebot</span>
-    <span>⚪ <b>Neu</b>: noch kein Vergleichspreis bekannt</span>
+    <span>⚪ <b>Kein Vergleich</b>: kein Normalpreis bekannt und nie günstiger gesehen</span>
   </div>
   <div id="list"></div>
 </main>
@@ -119,7 +119,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 <script>
 const eur = v => v==null ? "–" : v.toLocaleString("de-DE",{style:"currency",currency:"EUR"});
 const unitLbl = {kg:"kg",l:"l",stk:"Stück"};
-const BADGE = {good:["b-good","🟢 Top-Preis"],ok:["b-ok","🟡 Normales Angebot"],bad:["b-bad","🔴 Kein Schnäppchen"],neu:["b-neu","⚪ Neu"]};
+const BADGE = {good:["b-good","🟢 Top-Preis"],ok:["b-ok","🟡 Normales Angebot"],bad:["b-bad","🔴 Kein Schnäppchen"],neu:["b-neu","⚪ Kein Vergleich"]};
 const fmtDate = s => s ? s.slice(8,10)+"."+s.slice(5,7)+"." : "";
 const RANK = {good:2,ok:1,neu:0.5,bad:0};
 let DATA=[], CATS=[], active=new Set();
@@ -144,7 +144,7 @@ function card(o){
     <div class="barlbl"><span>Tiefst ${eur(o.tief)}</span><span>Höchst ${eur(o.hoch)}</span></div>`:""}
     ${o.hinweis?`<div class="hint">${o.hinweis}</div>`:""}
     <div class="facts">
-      <span>Üblicher Preis</span><b>${eur(o.normal)}</b>
+      ${o.normal||!o.zuletzt?`<span>Üblicher Preis</span><b>${eur(o.normal)}</b>`:`<span>Zuletzt gesehen</span><b>${eur(o.zuletzt)}</b>`}
       <span>Bisher gesehen</span><b>${o.beobachtungen?o.beobachtungen+"× in 90 Tagen":"erstes Mal"}</b>
       ${o.vergleich?`<span>Anderswo gemeldet</span><b class="${o.grundpreis<o.vergleich.median?"cheaper":"pricier"}" title="Open Prices: ${o.vergleich.anzahl} Meldung(en), z. B. ${(o.vergleich.beispiel||"lose Ware").replace(/"/g,"")}${o.vergleich.laeden.length?" · "+o.vergleich.laeden.join(", "):""}">Ø ${eur(o.vergleich.median)}/${u} (${o.vergleich.anzahl}×)</b>`:""}
       <span>Einschätzung</span><b>${o.grund}</b>

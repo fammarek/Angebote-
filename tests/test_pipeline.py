@@ -46,6 +46,13 @@ class Rating(unittest.TestCase):
         self.assertEqual(evaluate({"preis": 4.49, "regulaer": None}, prior)["rating"], "bad")
         self.assertEqual(evaluate({"preis": 3.79, "regulaer": None}, prior)["normal"], 5.49)
 
+    def test_same_price_without_regular_price_is_not_top(self):
+        prior = [{"preis": 7.99}, {"preis": 7.99}]
+        ev = evaluate({"preis": 7.99, "regulaer": None}, prior)
+        self.assertEqual(ev["rating"], "neu")
+        self.assertEqual(evaluate({"preis": 6.99, "regulaer": None}, prior)["rating"], "good")
+        self.assertEqual(evaluate({"preis": 8.99, "regulaer": None}, prior)["rating"], "bad")
+
     def test_regular_price_is_never_a_top_deal(self):
         prior = [{"preis": 5.49, "regulaer": 5.49}]
         self.assertEqual(evaluate({"preis": 5.49, "regulaer": 5.49}, prior)["rating"], "bad")

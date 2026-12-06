@@ -54,8 +54,16 @@ def evaluate(offer, prior):
     if prior_prices:
         if saving is not None and saving < 0.08:
             rating, reason = "bad", "kaum günstiger als üblich"
-        elif preis <= tief + 0.001:
+        elif preis < tief * 0.95:
+            rating = "good"
+            reason = f"−{round((1 - preis / tief) * 100)} % unter dem bisher günstigsten Preis ({tief:.2f} €)".replace(".", ",")
+        elif preis <= tief + 0.001 and saving is not None:
             rating, reason = "good", f"Tiefstpreis der letzten {WINDOW_DAYS} Tage"
+        elif preis <= tief + 0.001:
+            # Kein Normalpreis bekannt und nie billiger gesehen: gleicher Preis ist kein Schnäppchen
+            rating = "neu"
+            reason = ("immer derselbe Preis, kein Normalpreis bekannt" if max(prior_prices) <= preis + 0.001
+                      else "so günstig wie bisher am günstigsten, kein Normalpreis bekannt")
         elif preis > statistics.median(prior_prices) + 0.001:
             rating, reason = "bad", "teurer als sonst im Angebot"
         else:
@@ -71,7 +79,8 @@ def evaluate(offer, prior):
     else:
         rating, reason = "neu", "noch kein Vergleichspreis vorhanden"
 
-    return {"normal": normal, "tief": tief, "hoch": hoch, "ersparnis": saving,
+    zuletzt = prior[-1]["preis"] if prior else None
+    return {"normal": normal, "tief": tief, "hoch": hoch, "ersparnis": saving, "zuletzt": zuletzt,
             "rating": rating, "grund": reason, "beobachtungen": len(prior_prices)}
 
 
@@ -136,7 +145,9 @@ def build(run_date, sources=None, history_file=HISTORY_FILE, out_file=OUT_FILE, 
 
         qty = parse_quantity(o.get("menge_text") or o["name"])
         menge, einheit = qty if qty else (None, None)
-        prior = [h for h in history.get(key, []) if cutoff <= h["datum"] < today]
+        # frühere Beobachtungen, aber nicht dasselbe Angebot (gleicher Gültigkeitsbeginn) noch einmal
+        prior = [h for h in history.get(key, []) if cutoff <= h["datum"] < today
+                 and not (o.get("gueltig_von") and h.get("von") == o.get("gueltig_von"))]
         ev = evaluate(o, prior)
 
         offers.append({
@@ -150,7 +161,8 @@ def build(run_date, sources=None, history_file=HISTORY_FILE, out_file=OUT_FILE, 
         })
 
         entries = [h for h in history.get(key, []) if h["datum"] != today]
-        entries.append({"datum": today, "preis": o["preis"], "regulaer": o.get("regulaer")})
+        entries.append({"datum": today, "preis": o["preis"], "regulaer": o.get("regulaer"),
+                        "von": o.get("gueltig_von")})
         history[key] = entries[-200:]
 
     if prices:

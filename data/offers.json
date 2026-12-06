@@ -97,7 +97,7 @@
    "vergleich": {
     "median": 2.49,
     "min": 1.99,
-    "anzahl": 4,
+    "anzahl": 5,
     "laeden": [
      "Edeka",
      "Netto",
@@ -553,7 +553,7 @@
    "vergleich": {
     "median": 2.49,
     "min": 1.99,
-    "anzahl": 4,
+    "anzahl": 5,
     "laeden": [
      "Edeka",
      "Netto",
@@ -608,14 +608,13 @@
    "grund": "Tiefstpreis der letzten 90 Tage",
    "beobachtungen": 1,
    "vergleich": {
-    "median": 1.99,
-    "min": 0.99,
-    "anzahl": 10,
+    "median": 2.49,
+    "min": 1.79,
+    "anzahl": 5,
     "laeden": [
      "Bereket Market",
      "Edeka",
      "Kaufland",
-     "Lidl",
      "Netto"
     ],
     "beispiel": ""
@@ -847,11 +846,10 @@
    "beobachtungen": 0,
    "vergleich": {
     "median": 1.19,
-    "min": 0.99,
-    "anzahl": 5,
+    "min": 1.19,
+    "anzahl": 3,
     "laeden": [
      "Aldi",
-     "Lidl",
      "Netto"
     ],
     "beispiel": ""
@@ -1089,7 +1087,7 @@
    "vergleich": {
     "median": 11.95,
     "min": 11.95,
-    "anzahl": 1,
+    "anzahl": 2,
     "laeden": [
      "Bayern"
     ],
@@ -2771,15 +2769,15 @@
    "grund": "−59 % zum Normalpreis (noch keine Preisgeschichte)",
    "beobachtungen": 0,
    "vergleich": {
-    "median": 6.26,
+    "median": 4.29,
     "min": 2.32,
-    "anzahl": 3,
+    "anzahl": 4,
     "laeden": [
      "Netto",
      "Rewe",
      "V-MARKT"
     ],
-    "beispiel": "Grand Dessert Dark Chocolate"
+    "beispiel": "Ehrmann Grand dessert chocolade"
    }
   },
   {
@@ -2830,7 +2828,7 @@
    "vergleich": {
     "median": 22.14,
     "min": 22.14,
-    "anzahl": 1,
+    "anzahl": 2,
     "laeden": [
      "Netto"
     ],
@@ -4747,7 +4745,7 @@
    "vergleich": {
     "median": 14.95,
     "min": 14.95,
-    "anzahl": 3,
+    "anzahl": 1,
     "laeden": [
      "Kaufland"
     ],
@@ -4944,7 +4942,7 @@
     "laeden": [
      "V-MARKT"
     ],
-    "beispiel": "Hafer-Porridge Apfel-Zimt"
+    "beispiel": "Cremig-zartes Hafer-Porridge Schoko"
    }
   },
   {
@@ -5022,7 +5020,7 @@
     "laeden": [
      "Netto"
     ],
-    "beispiel": "Flotte Biene Bio-Blütenhonig"
+    "beispiel": "Flotte Biene Frühlings-Blütenhonig"
    }
   },
   {
@@ -5163,13 +5161,14 @@
    "grund": "−34 % zum Normalpreis (noch keine Preisgeschichte)",
    "beobachtungen": 0,
    "vergleich": {
-    "median": 13.97,
+    "median": 20.05,
     "min": 13.97,
-    "anzahl": 1,
+    "anzahl": 2,
     "laeden": [
-     "Edeka"
+     "Edeka",
+     "Netto"
     ],
-    "beispiel": "Magic Asia: Gebratene Nudeln Huhn"
+    "beispiel": "5 Minuten Terrine"
    }
   },
   {
@@ -6878,10 +6877,11 @@
    "grund": "−31 % zum Normalpreis (noch keine Preisgeschichte)",
    "beobachtungen": 0,
    "vergleich": {
-    "median": 1.98,
+    "median": 2.08,
     "min": 1.98,
-    "anzahl": 1,
+    "anzahl": 2,
     "laeden": [
+     "Edeka",
      "Rewe"
     ],
     "beispiel": "Spezi"
@@ -10191,11 +10191,11 @@
    "vergleich": {
     "median": 34.38,
     "min": 29.75,
-    "anzahl": 2,
+    "anzahl": 4,
     "laeden": [
      "Kaufland"
     ],
-    "beispiel": "WC Frisch Kraft aktiv"
+    "beispiel": "WC Stein Kraft aktiv Lemon"
    }
   },
   {
@@ -16820,7 +16820,16 @@
    "ersparnis": 0.33444816053511706,
    "rating": "good",
    "grund": "−33 % zum Normalpreis (noch keine Preisgeschichte)",
-   "beobachtungen": 0
+   "beobachtungen": 0,
+   "vergleich": {
+    "median": 13.9,
+    "min": 13.9,
+    "anzahl": 2,
+    "laeden": [
+     "Penny"
+    ],
+    "beispiel": "Tuc Cracker Sour Cream & Onion"
+   }
   }
  ]
 }

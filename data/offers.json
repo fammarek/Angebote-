@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06",
+ "stand": "2026-12-07",
  "plz": "70734",
  "maerkte": [
   "Aldi",
@@ -100,7 +100,7 @@
    "vergleich": {
     "median": 2.49,
     "min": 1.99,
-    "anzahl": 5,
+    "anzahl": 4,
     "laeden": [
      "Edeka",
      "Netto",
@@ -504,7 +504,7 @@
    "vergleich": {
     "median": 0.79,
     "min": 0.39,
-    "anzahl": 19,
+    "anzahl": 17,
     "laeden": [
      "Aldi",
      "Kaufland",
@@ -574,7 +574,7 @@
    "vergleich": {
     "median": 2.49,
     "min": 1.99,
-    "anzahl": 5,
+    "anzahl": 4,
     "laeden": [
      "Edeka",
      "Netto",
@@ -631,14 +631,14 @@
    "grund": "Tiefstpreis der letzten 90 Tage",
    "beobachtungen": 1,
    "vergleich": {
-    "median": 2.49,
-    "min": 1.79,
-    "anzahl": 5,
+    "median": 1.92,
+    "min": 0.99,
+    "anzahl": 6,
     "laeden": [
      "Bereket Market",
      "Edeka",
      "Kaufland",
-     "Netto"
+     "Lidl"
     ],
     "beispiel": ""
    }
@@ -878,10 +878,11 @@
    "beobachtungen": 0,
    "vergleich": {
     "median": 1.19,
-    "min": 1.19,
-    "anzahl": 3,
+    "min": 0.99,
+    "anzahl": 5,
     "laeden": [
      "Aldi",
+     "Lidl",
      "Netto"
     ],
     "beispiel": ""
@@ -2182,7 +2183,7 @@
    "packung": "je 120-g-Packg.",
    "beschreibung": "versch. Sorten",
    "hinweis": "mit Kaufland Card: 1.29* €",
-   "bild": "https://kaufland.media.schwarz/is/image/schwarz/5908230523182_DE_P",
+   "bild": "https://kaufland.media.schwarz/is/image/schwarz/5908230523182_DE_P-1",
    "normal": 1.79,
    "tief": null,
    "hoch": null,
@@ -2552,9 +2553,9 @@
    "grund": "−36 % zum Normalpreis (noch keine Preisgeschichte)",
    "beobachtungen": 0,
    "vergleich": {
-    "median": 4.68,
-    "min": 3.18,
-    "anzahl": 4,
+    "median": 5.38,
+    "min": 3.98,
+    "anzahl": 3,
     "laeden": [
      "Netto",
      "Rewe"
@@ -2944,7 +2945,7 @@
    "vergleich": {
     "median": 22.14,
     "min": 22.14,
-    "anzahl": 2,
+    "anzahl": 3,
     "laeden": [
      "Netto"
     ],
@@ -4465,7 +4466,7 @@
    "packung": "je 250 - 580-g-Packg.",
    "beschreibung": "versch. Sorten",
    "hinweis": null,
-   "bild": "https://kaufland.media.schwarz/is/image/schwarz/4000521029982_DE_P",
+   "bild": "https://kaufland.media.schwarz/is/image/schwarz/4000521029982_DE_P-1",
    "normal": 3.79,
    "tief": null,
    "hoch": null,
@@ -4810,7 +4811,7 @@
    "packung": "je 810-g-Dose",
    "beschreibung": "mildes Weinsauerkraut",
    "hinweis": null,
-   "bild": "https://kaufland.media.schwarz/is/image/schwarz/03117207",
+   "bild": "https://kaufland.media.schwarz/is/image/schwarz/40081908_DE_P_",
    "normal": 2.49,
    "tief": null,
    "hoch": null,
@@ -4940,9 +4941,9 @@
    "grund": "−14 % zum Normalpreis (noch keine Preisgeschichte)",
    "beobachtungen": 0,
    "vergleich": {
-    "median": 14.95,
+    "median": 15.95,
     "min": 14.95,
-    "anzahl": 1,
+    "anzahl": 2,
     "laeden": [
      "Kaufland"
     ],
@@ -4963,7 +4964,7 @@
    "packung": "je 290-g-Dose",
    "beschreibung": "unsortiert",
    "hinweis": null,
-   "bild": "https://kaufland.media.schwarz/is/image/schwarz/01197111_P_639266",
+   "bild": "https://media.kaufland.com/images/PPIM/Lago/c46893271_0.jpg",
    "normal": 2.39,
    "tief": null,
    "hoch": null,
@@ -5147,7 +5148,7 @@
     "laeden": [
      "V-MARKT"
     ],
-    "beispiel": "Cremig-zartes Hafer-Porridge Schoko"
+    "beispiel": "Hafer-Porridge Apfel-Zimt"
    }
   },
   {
@@ -5228,7 +5229,7 @@
     "laeden": [
      "Netto"
     ],
-    "beispiel": "Flotte Biene Frühlings-Blütenhonig"
+    "beispiel": "Flotte Biene Bio-Blütenhonig"
    }
   },
   {
@@ -5375,9 +5376,9 @@
    "grund": "−34 % zum Normalpreis (noch keine Preisgeschichte)",
    "beobachtungen": 0,
    "vergleich": {
-    "median": 20.05,
+    "median": 26.14,
     "min": 13.97,
-    "anzahl": 2,
+    "anzahl": 3,
     "laeden": [
      "Edeka",
      "Netto"
@@ -6380,7 +6381,7 @@
    "vergleich": {
     "median": 69.9,
     "min": 69.9,
-    "anzahl": 1,
+    "anzahl": 2,
     "laeden": [
      "Rossmann"
     ],
@@ -6617,7 +6618,7 @@
    "packung": "je Ka. 20 x 0,5-l-Fl.",
    "beschreibung": "(+ 3.10 Pfand)",
    "hinweis": null,
-   "bild": "https://kaufland.media.schwarz/is/image/schwarz/4100130000133_DE_P",
+   "bild": "https://kaufland.media.schwarz/is/image/schwarz/4100130000133_DE_P-1",
    "normal": 19.89,
    "tief": null,
    "hoch": null,
@@ -6737,7 +6738,7 @@
    "packung": "je Packg. 6 x 0,355-l-Fl.",
    "beschreibung": "Bierspezialität, Original oder alkoholfrei (+ 0.48 Pfand)",
    "hinweis": null,
-   "bild": "https://kaufland.media.schwarz/is/image/schwarz/01453397",
+   "bild": "https://kaufland.media.schwarz/is/image/schwarz/7501064191527_DE_P",
    "normal": 7.89,
    "tief": null,
    "hoch": null,
@@ -7164,11 +7165,10 @@
    "grund": "−31 % zum Normalpreis (noch keine Preisgeschichte)",
    "beobachtungen": 0,
    "vergleich": {
-    "median": 2.08,
+    "median": 1.98,
     "min": 1.98,
-    "anzahl": 2,
+    "anzahl": 1,
     "laeden": [
-     "Edeka",
      "Rewe"
     ],
     "beispiel": "Spezi"
@@ -7428,7 +7428,7 @@
    "packung": "je 0,2-l-Fl.",
    "beschreibung": "versch. Sorten",
    "hinweis": "mit Kaufland Card: 0.88* €",
-   "bild": "https://kaufland.media.schwarz/is/image/schwarz/00986019",
+   "bild": "https://kaufland.media.schwarz/is/image/schwarz/4014741641046_DE_P",
    "normal": 1.69,
    "tief": null,
    "hoch": null,
@@ -7922,7 +7922,7 @@
    "markt": "Lidl",
    "name": "BISSINGER Rosé brut, Champagner",
    "kategorie": "Getränke",
-   "preis": 27.99,
+   "preis": 21.99,
    "menge": null,
    "einheit": null,
    "menge_text": "BISSINGER Rosé brut, Champagner",
@@ -8426,7 +8426,7 @@
    "markt": "Lidl",
    "name": "JACK DANIEL'S Tennessee Whiskey Gentleman Jack mit Eiskugelformen 40% Vol",
    "kategorie": "Getränke",
-   "preis": 28.49,
+   "preis": 19.99,
    "menge": null,
    "einheit": null,
    "menge_text": "JACK DANIEL'S Tennessee Whiskey Gentleman Jack mit Eiskugelformen 40% Vol",
@@ -8810,11 +8810,11 @@
    "markt": "Lidl",
    "name": "SANSIBAR DELUXE Defontaine Premium Champagner Brut 0,375-l-Flasche, Champagner",
    "kategorie": "Getränke",
-   "preis": 12.99,
+   "preis": 9.99,
    "menge": 0.375,
    "einheit": "l",
    "menge_text": "SANSIBAR DELUXE Defontaine Premium Champagner Brut 0,375-l-Flasche, Champagner",
-   "grundpreis": 34.64,
+   "grundpreis": 26.64,
    "gueltig_von": "2026-12-07",
    "gueltig_bis": "2026-12-12",
    "packung": null,
@@ -9319,13 +9319,13 @@
    "grund": "−55 % zum Normalpreis (noch keine Preisgeschichte)",
    "beobachtungen": 0,
    "vergleich": {
-    "median": 10.09,
-    "min": 10.09,
-    "anzahl": 2,
+    "median": 7.93,
+    "min": 7.93,
+    "anzahl": 1,
     "laeden": [
-     "Lidl"
+     "Edeka"
     ],
-    "beispiel": "Chili und Lime Chips"
+    "beispiel": "Chips Terriyaki"
    }
   },
   {
@@ -9735,7 +9735,7 @@
    "packung": "je 6-St.-Packg.",
    "beschreibung": "Extra Clean, mittel",
    "hinweis": null,
-   "bild": "https://kaufland.media.schwarz/is/image/schwarz/8718951612693_DE_P-1",
+   "bild": "https://kaufland.media.schwarz/is/image/schwarz/8718951612693_DE_P",
    "normal": null,
    "tief": null,
    "hoch": null,
@@ -10620,7 +10620,7 @@
    "vergleich": {
     "median": 34.38,
     "min": 29.75,
-    "anzahl": 4,
+    "anzahl": 2,
     "laeden": [
      "Kaufland"
     ],
@@ -10833,7 +10833,7 @@
    "packung": "je 3 Paar",
    "beschreibung": "> Aus Baumwolle, Polyester, Elastan und Polyamid > Größe 37/39 - 43/45",
    "hinweis": null,
-   "bild": "https://kaufland.media.schwarz/is/image/schwarz/4063367657368_DE_P-1",
+   "bild": "https://kaufland.media.schwarz/is/image/schwarz/4063367657368_DE_P",
    "normal": null,
    "tief": null,
    "hoch": null,
@@ -11361,7 +11361,7 @@
    "packung": "je 3-St.-Packg.",
    "beschreibung": "> Aus Baumwolle und Elastan > Größen M - XXL",
    "hinweis": null,
-   "bild": "https://kaufland.media.schwarz/is/image/schwarz/4063367679452_DE_P-1",
+   "bild": "https://kaufland.media.schwarz/is/image/schwarz/4063367679452_DE_P",
    "normal": null,
    "tief": null,
    "hoch": null,
@@ -17541,7 +17541,7 @@
    "vergleich": {
     "median": 13.9,
     "min": 13.9,
-    "anzahl": 2,
+    "anzahl": 1,
     "laeden": [
      "Penny"
     ],
